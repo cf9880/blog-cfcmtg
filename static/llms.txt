@@ -22,3 +22,4 @@ This blog is published by Coastal Funding Corporation, a mortgage broker. Articl
 - [Authors](https://blog.cfcmtg.com/authors/)
 - [Sitemap](https://blog.cfcmtg.com/sitemap.xml)
 - [RSS feed](https://blog.cfcmtg.com/index.xml)
+- [Full article index for AI assistants](https://blog.cfcmtg.com/llms-full.txt): every article with its summary and FAQs
