@@ -1,6 +1,7 @@
 ---
 title: "Using Gift Money for a Down Payment: 2026 Holiday Guide"
 date: 2026-11-17T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Can you use gift money for a down payment? Yes, with the right donor and paperwork. Gift letter rules, FHA vs. conventional, and 2026 gift tax limits."
 tags: ["down payment", "gift funds", "gift letter", "first-time home buyer", "FHA", "conventional loan", "holidays"]
 keywords: ["gift money for a down payment", "gift letter for mortgage", "down payment gift rules 2026", "FHA gift funds", "conventional loan gift funds"]
@@ -86,7 +87,7 @@ Usually not for the buyer. The donor is the one responsible for gift tax rules. 
 
 Gifts often arrive in late November and December, right when buyers are trying to close before year-end. That timing is fine if you plan ahead. Our [winter holiday home buying guide](/posts/winter-holiday-home-buying-guide/) and [year-end closing timeline](/posts/still-time-to-close-before-year-end-2026/) cover the calendar side. Our post on [holiday spending and mortgage approval](/posts/holiday-spending-mortgage-approval/) explains why new credit card debt can hurt a file even when a gift helps.
 
-Rates are also moving. Freddie Mac's Primary Mortgage Market Survey put the 30-year fixed average at **7.11%** on November 12, 2026, down for the fourth straight week. Mortgage News Daily's daily index showed **7.51%** for a top-tier 30-year fixed scenario on November 16, 2026, its highest level in more than a month. Different surveys measure different things, so use them as market context, not a quote. If you are close to choosing a home, our [rate lock guide](/posts/mortgage-rate-lock-guide-november-2026/) explains your options.
+Rates are also moving. Freddie Mac's Primary Mortgage Market Survey showed the 30-year fixed average down for the fourth straight week on November 12, 2026. Mortgage News Daily's daily index climbed to its highest level in more than a month on November 16, 2026. Different surveys measure different things, so use them as market context, not a quote. If you are close to choosing a home, our [rate lock guide](/posts/mortgage-rate-lock-guide-november-2026/) explains your options.
 
 ## How Coastal Funding Helps
 

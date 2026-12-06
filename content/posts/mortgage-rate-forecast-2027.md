@@ -1,7 +1,8 @@
 ---
 title: "Mortgage Rate Forecast 2027: What Fannie Mae and MBA Expect"
 date: 2026-11-26T07:00:00-06:00
-description: "Mortgage rate forecast 2027: Fannie Mae and MBA see the 30-year near 7.1%-7.2% next year. What it means for buyers and homeowners this holiday season."
+lastmod: 2026-12-06T13:00:00-06:00
+description: "Mortgage rate forecast 2027: Fannie Mae and MBA see the 30-year staying near today's levels next year. What it means for buyers and homeowners this holiday season."
 tags: ["mortgage rates", "mortgage rate forecast", "2027 housing market", "mortgage news", "home buying", "refinance"]
 keywords: ["mortgage rate forecast 2027", "will mortgage rates go down in 2027", "fannie mae mortgage rate forecast", "mba mortgage forecast 2027", "mortgage rates thanksgiving 2026"]
 author: "Coastal Funding Corporation"
@@ -10,77 +11,63 @@ image_alt: "Illustration for the mortgage rate forecast 2027: a family home at t
 draft: false
 faq:
   - q: "What is the mortgage rate forecast for 2027?"
-    a: "Fannie Mae's November 12, 2026 forecast projects a 7.2% average 30-year fixed rate in 2027. The MBA's November 17, 2026 forecast has 7.2% for the first three quarters of 2027 and 7.1% in the fourth quarter. These are projections, not offers."
+    a: "Fannie Mae's November 12, 2026 forecast expects the 30-year fixed rate to hold steady near today's levels in every quarter of 2027. The MBA's November 17, 2026 forecast also stays close to today's levels, with only a slight dip in the fourth quarter. These are projections, not offers."
   - q: "Will mortgage rates go down in 2027?"
-    a: "The two largest published forecasts expect only small changes. MBA sees a dip from 7.3% in late 2026 to 7.1% by late 2027, while Fannie Mae holds near 7.2%. Forecasts change often, so plan around a payment you can afford today."
+    a: "The two largest published forecasts expect only small changes. MBA sees a slight dip from late 2026 to late 2027, while Fannie Mae holds steady. Forecasts change often, so plan around a payment you can afford today."
   - q: "What are mortgage rates on Thanksgiving 2026?"
-    a: "Freddie Mac's 30-year fixed averaged 7.21% for the week of November 25, 2026, down from 7.28% the week before. Mortgage News Daily's daily index was 7.26% on November 25."
+    a: "Freddie Mac's 30-year fixed average dipped for the week of November 25, 2026, from the week before, and Mortgage News Daily's daily index reached a two-week low that day. Rates remained well above a year earlier."
   - q: "Should I wait for lower rates to buy a home?"
     a: "Waiting can make sense only if your budget or credit needs time. Forecasters don't expect big drops in 2027, and prices are still projected to rise slightly, so many buyers focus on the payment, not the perfect rate."
   - q: "Are home prices expected to fall in 2027?"
     a: "Not in the major forecasts. Fannie Mae projects 0.6% home price growth from late 2026 to late 2027, and MBA projects 0.2% growth in the FHFA purchase-only index for 2027."
 ---
 
-**The mortgage rate forecast for 2027 is mostly flat. Fannie Mae's November 12, 2026 forecast projects a 7.2% average 30-year fixed rate in 2027, and the Mortgage Bankers Association (MBA) expects 7.2% easing to 7.1% by late 2027. For Thanksgiving week, Freddie Mac's 30-year average dipped to 7.21%.**
+**The mortgage rate forecast for 2027 is mostly flat. Fannie Mae's November 12, 2026 forecast expects 30-year fixed rates in 2027 to stay close to today's levels, and the Mortgage Bankers Association (MBA) expects only a slight easing by late 2027. For Thanksgiving week, Freddie Mac's 30-year average dipped slightly.**
 
 Happy Thanksgiving from all of us at Coastal Funding. While the turkey's in the oven, plenty of families are also asking a money question: will mortgage rates go down next year? Here's a plain-English look at what the major forecasters expect for 2027, what rates are doing right now, and how to plan whether you're buying, refinancing, or tapping equity.
 
 ## Key Takeaways
 
-- **Rates dipped for the holiday.** Freddie Mac's 30-year fixed averaged 7.21% as of November 25, 2026, down from 7.28% a week earlier. A year ago it was 6.23%.
-- **Fannie Mae sees about 7.2% all of 2027.** Its November forecast holds the 30-year average at 7.2% in every quarter of 2027.
-- **MBA sees a slow drift lower.** MBA projects 7.3% in late 2026, 7.2% for most of 2027 and 7.1% in the fourth quarter.
+- **Rates dipped for the holiday.** Freddie Mac's 30-year fixed average eased the week of November 25, 2026, but stayed well above its level a year ago.
+- **Fannie Mae sees flat rates all of 2027.** Its November forecast holds the 30-year average steady in every quarter of 2027.
+- **MBA sees a slow drift lower.** MBA projects only small step-downs from late 2026 through the fourth quarter of 2027.
 - **Home prices are expected to rise slightly,** not fall, in both forecasts.
 - **Forecasts are not offers.** They change every month, and your rate depends on your credit, down payment, and loan type.
 
 ## What Is the Mortgage Rate Forecast for 2027?
 
-Here are the latest published 30-year fixed-rate forecasts from two of the most watched sources. Both are quarterly averages.
+Here's what the latest published 30-year fixed-rate forecasts from two of the most watched sources say, in plain words. Both are quarterly averages.
 
-| Forecaster (release date) | Q4 2026 | Q1 2027 | Q2 2027 | Q3 2027 | Q4 2027 |
-|---|---|---|---|---|---|
-| Fannie Mae ESR Group (Nov. 12, 2026) | 7.2% | 7.2% | 7.2% | 7.2% | 7.2% |
-| MBA Mortgage Finance Forecast (Nov. 17, 2026) | 7.3% | 7.2% | 7.2% | 7.2% | 7.1% |
+| Forecaster (release date) | Q4 2026 to Q4 2027 outlook |
+|---|---|
+| Fannie Mae ESR Group (Nov. 12, 2026) | Flat: the same quarterly average from late 2026 through late 2027, close to today's rates |
+| MBA Mortgage Finance Forecast (Nov. 17, 2026) | A slow drift lower: small step-downs from late 2026, ending 2027 only slightly below today's rates |
 
 *Sources: [Fannie Mae Housing Forecast, November 2026](https://www.fanniemae.com/media/58571/display); [MBA Mortgage Finance Forecast, November 17, 2026](https://www.mba.org/docs/default-source/research-and-forecasts/forecasts/2026/mortgage-finance-forecast-nov-2026.pdf). Fannie Mae notes its rate forecast is based on rates as of October 30, 2026.*
 
 A few other views are worth knowing, with less detail behind them:
 
-- **Goldman Sachs Research** has cited a 6.4% level for 2027 without quarterly figures, according to The Mortgage Reports.
+- **Goldman Sachs Research** has cited a lower 2027 level than Fannie Mae or MBA, without quarterly figures, according to The Mortgage Reports.
 - **The National Association of REALTORS® (NAR)** postponed its 2027 forecast to December 16, 2026, The Mortgage Reports said, citing Homes.com.
 
 ### Why do the forecasts barely move?
 
-Mortgage rates follow longer-term bond yields, especially the 10-year Treasury, plus a spread. MBA's forecast assumes the 10-year Treasury yield averages about 5.0% in the first three quarters of 2027 and 4.9% late in the year. When forecasters expect bond yields to stay high, their mortgage rate forecasts stay high too. For more on this, see our guide to [what moves mortgage rates](/posts/what-moves-mortgage-rates/).
+Mortgage rates follow longer-term bond yields, especially the 10-year Treasury, plus a spread. MBA's forecast assumes the 10-year Treasury yield stays high through the first three quarters of 2027 and eases only slightly late in the year. When forecasters expect bond yields to stay high, their mortgage rate forecasts stay high too. For more on this, see our guide to [what moves mortgage rates](/posts/what-moves-mortgage-rates/).
 
 ## What Are Mortgage Rates This Thanksgiving?
 
 Because Thanksgiving falls on Thursday, Freddie Mac released its weekly survey a day early, on Wednesday, November 25.
 
-| Survey | Date | 30-year fixed | 15-year fixed |
-|---|---|---|---|
-| Freddie Mac PMMS (weekly) | Nov. 25, 2026 | 7.21% | 6.54% |
-| Freddie Mac PMMS (weekly) | Nov. 19, 2026 | 7.28% | 6.66% |
-| Mortgage News Daily (daily) | Nov. 25, 2026 | 7.26% | 6.82% |
+- **Freddie Mac PMMS (Nov. 25, 2026):** The 30-year and 15-year averages both eased from the week before.
+- **Mortgage News Daily (Nov. 25, 2026):** Lenders' rates reached a two-week low, with the 30-year index down from the day before. Its FHA and VA indexes ran below the conventional 30-year.
 
-*Sources: [Freddie Mac PMMS](https://www.freddiemac.com/pmms); [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates). National averages, not offers.*
-
-Mortgage News Daily said lenders' rates reached a two-week low on November 25, with the 30-year index down from 7.32% the day before. Its 30-year FHA index was 6.95% and its 30-year VA index was 6.96%. Last week's rate picture is in our [Thanksgiving week rates update](/posts/mortgage-rates-thanksgiving-week-2026/).
+*Sources: [Freddie Mac PMMS](https://www.freddiemac.com/pmms); [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates). National trends, not offers.* Last week's rate picture is in our [Thanksgiving week rates update](/posts/mortgage-rates-thanksgiving-week-2026/).
 
 ## What Would a Forecasted Rate Mean for Your Payment?
 
-Here's principal and interest on a $350,000, 30-year fixed loan at today's average and at the forecast levels.
+If MBA's forecast is right, the slight dip it expects by late 2027 would trim principal and interest only a little on a typical loan. A bigger drop, like the one Goldman Sachs has cited, would make a larger difference, but none of these forecasts is a promise.
 
-| Rate | Monthly principal and interest |
-|---|---|
-| 7.21% (Freddie Mac, Nov. 25, 2026) | About $2,378 |
-| 7.1% (MBA, Q4 2027) | About $2,352 |
-| 7.0% | About $2,329 |
-| 6.4% (Goldman Sachs level for 2027) | About $2,189 |
-
-*Illustrative only, not quotes. Excludes taxes, insurance, mortgage insurance and HOA dues.*
-
-The gap between today and MBA's late-2027 forecast is about $26 a month on this loan. That's real money, but it's small compared with what a better credit score, a larger down payment, or seller-paid costs can do.
+That's real money, but it's often small compared with what a better credit score, a larger down payment, or seller-paid costs can do. Ask a loan officer to show you what a change in rate would mean for your own loan amount.
 
 ## Will Home Prices Fall in 2027?
 
@@ -97,7 +84,7 @@ For more on the new limit, read our [2027 conforming loan limits guide](/posts/2
 It depends on your goals. Here's a simple way to think about it:
 
 - **Buying a home:** If the payment fits your budget today, waiting for a forecast that may not happen has a cost too. Fannie Mae projects existing-home sales of about 3.99 million in 2027, roughly flat with 2026, so quiet markets can give prepared buyers room to negotiate.
-- **Refinancing:** Rates are about a point higher than a year ago, so a rate-and-term refinance makes sense for fewer people right now. Our [year-end refinance guide](/posts/should-i-refinance-before-year-end-2026/) covers when it can still help.
+- **Refinancing:** Rates are noticeably higher than a year ago, so a rate-and-term refinance makes sense for fewer people right now. Our [year-end refinance guide](/posts/should-i-refinance-before-year-end-2026/) covers when it can still help.
 - **Tapping equity:** If you have a low first-mortgage rate, a HELOC (home equity line of credit) lets you borrow against your equity without replacing that rate. Coastal Funding offers HELOCs.
 
 ### Terms to know
@@ -117,15 +104,15 @@ It depends on your goals. Here's a simple way to think about it:
 
 ### What is the mortgage rate forecast for 2027?
 
-Fannie Mae's November 12, 2026 forecast projects a 7.2% average 30-year fixed rate in 2027. The MBA's November 17, 2026 forecast has 7.2% for the first three quarters of 2027 and 7.1% in the fourth quarter. These are projections, not offers.
+Fannie Mae's November 12, 2026 forecast expects the 30-year fixed rate to hold steady near today's levels in every quarter of 2027. The MBA's November 17, 2026 forecast also stays close to today's levels, with only a slight dip in the fourth quarter. These are projections, not offers.
 
 ### Will mortgage rates go down in 2027?
 
-The two largest published forecasts expect only small changes. MBA sees a dip from 7.3% in late 2026 to 7.1% by late 2027, while Fannie Mae holds near 7.2%. Forecasts change often, so plan around a payment you can afford today.
+The two largest published forecasts expect only small changes. MBA sees a slight dip from late 2026 to late 2027, while Fannie Mae holds steady. Forecasts change often, so plan around a payment you can afford today.
 
 ### What are mortgage rates on Thanksgiving 2026?
 
-Freddie Mac's 30-year fixed averaged 7.21% for the week of November 25, 2026, down from 7.28% the week before. Mortgage News Daily's daily index was 7.26% on November 25.
+Freddie Mac's 30-year fixed average dipped for the week of November 25, 2026, from the week before, and Mortgage News Daily's daily index reached a two-week low that day. Rates remained well above a year earlier.
 
 ### Should I wait for lower rates to buy a home?
 

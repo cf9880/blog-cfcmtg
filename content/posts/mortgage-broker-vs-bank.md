@@ -1,6 +1,7 @@
 ---
 title: "Mortgage Broker vs. Bank: Which Is Better for Your Loan?"
 date: 2026-10-21T06:30:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Mortgage broker vs. bank: how each works, how they're paid, and why comparing more rate quotes can save money, based on Freddie Mac research."
 tags: ["mortgage broker", "mortgage tips", "first-time homebuyers", "refinance", "rate shopping"]
 keywords: ["mortgage broker vs bank", "mortgage broker", "compare mortgage rates", "wholesale lender"]
@@ -57,7 +58,7 @@ Yes, and the research backs it up.
 - During the high-rate months of October and November 2022, **two quotes** could have saved as much as **$600 a year**, and **four or more** could have saved **more than $1,200 a year**.
 - An earlier [Freddie Mac analysis](https://www.freddiemac.com/fmac-resources/research/pdf/201804-Insight.pdf) found one extra quote saved about $1,500 over the life of a typical loan, and five quotes saved about $3,000.
 
-Rates are high again today. Freddie Mac's 30-year average was 7.40% the week of October 15, 2026, compared with 6.27% a year earlier ([Freddie Mac](https://www.freddiemac.com/pmms)). When rates are high, small differences between lenders matter more. A broker makes that comparison simpler.
+Rates are high again today. Freddie Mac's 30-year average in mid-October 2026 was well above where it stood a year earlier ([Freddie Mac](https://www.freddiemac.com/pmms)). When rates are high, small differences between lenders matter more. A broker makes that comparison simpler.
 
 ## How Do Mortgage Brokers Get Paid?
 

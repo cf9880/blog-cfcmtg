@@ -1,6 +1,7 @@
 ---
 title: "What Moves Mortgage Rates? The Fed, Inflation and Bonds"
 date: 2026-10-21T06:45:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "What moves mortgage rates? How the Fed, inflation reports, and the bond market drive rates, with October 2026 updates from Freddie Mac and MND."
 tags: ["mortgage rates", "federal reserve", "inflation", "mortgage news", "rate lock"]
 keywords: ["what moves mortgage rates", "mortgage rates today", "Fed and mortgage rates", "mortgage-backed securities"]
@@ -12,11 +13,11 @@ faq:
   - q: "Does the Fed set mortgage rates?"
     a: "No. The Federal Reserve sets the federal funds rate, a short-term rate for banks. Mortgage rates are driven mainly by the bond market, especially mortgage-backed securities, though Fed decisions and expectations influence those markets."
   - q: "What did the Fed do in September 2026?"
-    a: "On September 16, 2026, the Fed raised the federal funds target range by a quarter point to 3.75% to 4%. Its next meeting is October 27-28, 2026."
+    a: "On September 16, 2026, the Fed raised the federal funds target range by a quarter point. Its next meeting is October 27-28, 2026."
   - q: "Why do inflation reports affect mortgage rates?"
     a: "Higher inflation reduces the value of the fixed payments bond investors receive, so they demand higher yields. Those higher yields usually push mortgage rates up."
   - q: "What is the average 30-year mortgage rate now?"
-    a: "Freddie Mac's survey showed 7.40% for the week of October 15, 2026. Mortgage News Daily's daily index was also 7.40% on October 20, 2026."
+    a: "In mid-October 2026, Freddie Mac's weekly survey and Mortgage News Daily's daily index both showed the 30-year fixed holding near recent highs, well above a year earlier."
   - q: "Should I lock my rate or float?"
     a: "Locking protects you from increases while your loan is in process. Floating can pay off if rates fall but adds risk. A loan officer can help you weigh the timing for your closing date."
 ---
@@ -28,7 +29,7 @@ faq:
 - The **Fed sets short-term rates**, not mortgage rates.
 - Mortgage rates follow **mortgage-backed securities (MBS)** and tend to move with the **10-year Treasury yield**.
 - **Inflation data** is one of the biggest rate movers.
-- Freddie Mac's 30-year average was **7.40%** the week of October 15, 2026, up from **6.27%** a year earlier.
+- Freddie Mac's 30-year average held near recent highs the week of October 15, 2026, well above a year earlier.
 - The Fed **raised rates on September 16, 2026**, and meets again **October 27-28**.
 
 ## Does the Federal Reserve Set Mortgage Rates?
@@ -41,7 +42,7 @@ The Fed still matters, though. Its decisions and comments shape what investors e
 
 ## What Did the Fed Do Recently?
 
-On **September 16, 2026**, the Federal Reserve raised its target range by a quarter point to **3.75% to 4%**, in a 12-0 vote. Its statement said "inflation remains elevated" ([Federal Reserve](https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm)).
+On **September 16, 2026**, the Federal Reserve raised its target range by a quarter point, in a 12-0 vote. Its statement said "inflation remains elevated" ([Federal Reserve](https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm)).
 
 Minutes from that meeting, released October 7, said most officials thought **another increase would likely be appropriate by year end**. The next meeting is **October 27-28, 2026**, per the [Fed's calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm).
 
@@ -77,8 +78,8 @@ The market sets the baseline. Your own rate also depends on your **credit score,
 
 ## Where Are Mortgage Rates Right Now?
 
-- **Freddie Mac PMMS (Oct. 15, 2026):** 30-year fixed averaged **7.40%**, unchanged from the prior week. The 15-year averaged **6.71%** ([Freddie Mac](https://www.freddiemac.com/pmms)). Freddie Mac publishes its survey every Thursday at noon Eastern.
-- **Mortgage News Daily (Oct. 20, 2026):** A top-tier 30-year fixed was **7.40%**, down from 7.43% the day before. The 30-year FHA was 7.02%, 30-year VA 7.04%, and 30-year jumbo 7.65%.
+- **Freddie Mac PMMS (Oct. 15, 2026):** The 30-year fixed average was unchanged from the prior week, and the 15-year stayed below it ([Freddie Mac](https://www.freddiemac.com/pmms)). Freddie Mac publishes its survey every Thursday at noon Eastern.
+- **Mortgage News Daily (Oct. 20, 2026):** The top-tier 30-year fixed index edged down from the day before. FHA and VA indexes ran below it, and jumbo ran above it.
 
 Higher rates are cooling sales. The National Association of Realtors reported existing-home sales at a 3.99 million annual pace in September 2026 ([Mortgage News Daily](https://www.mortgagenewsdaily.com/news/10162026-existing-home-sales-nar-inventory-prices-appr)).
 
@@ -99,7 +100,7 @@ No. The Federal Reserve sets the federal funds rate, a short-term rate for banks
 
 ### What did the Fed do in September 2026?
 
-On September 16, 2026, the Fed raised the federal funds target range by a quarter point to 3.75% to 4%. Its next meeting is October 27-28, 2026.
+On September 16, 2026, the Fed raised the federal funds target range by a quarter point. Its next meeting is October 27-28, 2026.
 
 ### Why do inflation reports affect mortgage rates?
 
@@ -107,7 +108,7 @@ Higher inflation reduces the value of the fixed payments bond investors receive,
 
 ### What is the average 30-year mortgage rate now?
 
-Freddie Mac's survey showed 7.40% for the week of October 15, 2026. Mortgage News Daily's daily index was also 7.40% on October 20, 2026.
+In mid-October 2026, Freddie Mac's weekly survey and Mortgage News Daily's daily index both showed the 30-year fixed holding near recent highs, well above a year earlier.
 
 ### Should I lock my rate or float?
 

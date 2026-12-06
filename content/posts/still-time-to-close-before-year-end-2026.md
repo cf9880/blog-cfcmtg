@@ -1,6 +1,7 @@
 ---
 title: "Still Time to Close on a Home Before Year-End 2026"
 date: 2026-11-15T07:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Is there still time to close on a home before year-end 2026? Average closings take about 37 days, so a late-December move-in is realistic if you start now."
 tags: ["home buying", "closing timeline", "holidays", "year-end", "mortgage process", "first-time home buyer"]
 keywords: ["still time to close on a home before year-end", "how long to close on a house 2026", "buy a home before the holidays", "mortgage closing timeline", "close on a house in December"]
@@ -31,7 +32,7 @@ Today is mid-November. The holidays are close, but a typical mortgage timeline c
 - **Thanksgiving (November 26) is likely too soon** to start a new purchase. Late December or year-end is the more realistic target.
 - **The Closing Disclosure must arrive at least three business days before closing**, per the [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/ask-cfpb/when-do-i-get-a-closing-disclosure-en-179/).
 - **Winter buyers often face less competition.** The National Association of REALTORS® reported a 5.1-month supply of existing homes in October 2026, up from 4.4 months a year earlier.
-- **Rates eased this week.** Freddie Mac's 30-year average was **7.11%** on November 12, 2026, the lowest level in seven weeks.
+- **Rates eased this week.** Freddie Mac's 30-year average fell to its lowest level in seven weeks on November 12, 2026.
 
 ## How Long Does a Mortgage Closing Really Take?
 
@@ -78,7 +79,7 @@ Nationally, the market has loosened a bit compared with last fall. On November 1
 
 NAR's seasonal research has also long noted that December through February is typically the slowest stretch of the year, with fewer buyers and more time on market. Less competition does not mean a bargain in every neighborhood, and it does not speed up underwriting. It can mean you have a little more room to negotiate a closing date that actually fits a mortgage.
 
-Freddie Mac's weekly average for a 30-year fixed loan was **7.11%** on November 12, 2026, down from 7.18% the prior week and the lowest reading in seven weeks. A year earlier it was 6.24%. Market averages are not quotes, but a slightly lower rate than last month is useful context if you are deciding whether to start now.
+Freddie Mac's weekly average for a 30-year fixed loan fell on November 12, 2026, to its lowest reading in seven weeks, though it remained above its level a year earlier. Market averages are not quotes, but a slightly lower rate than last month is useful context if you are deciding whether to start now.
 
 ## What Should I Do This Week?
 

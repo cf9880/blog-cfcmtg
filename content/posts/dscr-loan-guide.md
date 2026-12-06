@@ -1,6 +1,7 @@
 ---
 title: "What Is a DSCR Loan? A Plain-English Guide for Investors"
 date: 2026-10-21T06:15:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "What is a DSCR loan? Learn how debt service coverage ratio loans qualify rental properties on rent instead of personal income, with a simple example."
 tags: ["dscr", "investment property", "real estate investing", "rental property", "self-employed"]
 keywords: ["DSCR loan", "debt service coverage ratio", "DSCR loan requirements", "investment property loan"]
@@ -12,7 +13,7 @@ faq:
   - q: "What does DSCR stand for?"
     a: "DSCR stands for debt service coverage ratio. For a rental property loan, it compares the property's monthly rent with its monthly housing payment."
   - q: "How do you calculate DSCR?"
-    a: "Divide the property's monthly rent by its monthly principal, interest, taxes, insurance, and any HOA dues (PITIA). For example, $2,400 in rent divided by a $2,000 payment equals a DSCR of 1.20."
+    a: "Divide the property's monthly rent by its monthly principal, interest, taxes, insurance, and any HOA dues (PITIA). For example, if the rent is 20% more than the full monthly payment, the DSCR is 1.20."
   - q: "Do DSCR loans require tax returns?"
     a: "Usually not for personal income. DSCR loans are qualified mainly on the property's rental income, though lenders still check credit, assets, and reserves."
   - q: "What DSCR do lenders want?"
@@ -47,16 +48,12 @@ Here's the formula:
 
 Let's walk through a simple, made-up example:
 
-- Expected monthly rent: **$2,400**
-- Principal and interest: $1,550
-- Property taxes: $250
-- Homeowners insurance: $150
-- HOA dues: $50
-- **Total PITIA: $2,000**
+- Add up principal and interest, property taxes, homeowners insurance, and any HOA dues to get the **total PITIA**.
+- Compare the expected monthly rent with that total.
 
-$2,400 ÷ $2,000 = **1.20 DSCR**. The rent covers the payment with 20% to spare.
+If the rent is 20% more than PITIA, the DSCR is **1.20**. The rent covers the payment with 20% to spare.
 
-If the rent were $1,800, the DSCR would be 0.90. Some lenders still work with ratios below 1.0, but terms are usually tighter.
+If the rent came in 10% below PITIA, the DSCR would be 0.90. Some lenders still work with ratios below 1.0, but terms are usually tighter.
 
 ### Where Does the Rent Number Come From?
 
@@ -99,7 +96,7 @@ If you have strong W-2 income and only one or two rentals, a conventional loan m
 
 - **More homes to choose from:** The National Association of Realtors reported 1.60 million homes for sale in September 2026, up 4.6% from a year earlier, with a median of 33 days on market (via [Mortgage News Daily](https://www.mortgagenewsdaily.com/news/10162026-existing-home-sales-nar-inventory-prices-appr)).
 - **Prices still rising, slowly:** The national median existing-home price was $417,500 in September 2026, up 1.3% year over year.
-- **Rates are elevated:** Freddie Mac's 30-year average was 7.40% the week of October 15, 2026. Higher rates make your DSCR math more important. For more on why rates move, see [What Moves Mortgage Rates?](../what-moves-mortgage-rates/)
+- **Rates are elevated:** Freddie Mac's 30-year average held near recent highs in mid-October 2026. Higher rates make your DSCR math more important. For more on why rates move, see [What Moves Mortgage Rates?](../what-moves-mortgage-rates/)
 
 ## How Do I Get Started With a DSCR Loan?
 
@@ -116,7 +113,7 @@ DSCR stands for debt service coverage ratio. For a rental property loan, it comp
 
 ### How do you calculate DSCR?
 
-Divide the property's monthly rent by its monthly principal, interest, taxes, insurance, and any HOA dues (PITIA). For example, $2,400 in rent divided by a $2,000 payment equals a DSCR of 1.20.
+Divide the property's monthly rent by its monthly principal, interest, taxes, insurance, and any HOA dues (PITIA). For example, if the rent is 20% more than the full monthly payment, the DSCR is 1.20.
 
 ### Do DSCR loans require tax returns?
 

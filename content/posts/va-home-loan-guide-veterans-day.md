@@ -1,6 +1,7 @@
 ---
 title: "VA Home Loan Guide for Veterans Day: Benefits and Costs"
 date: 2026-10-21T06:00:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "VA home loan guide for Veterans Day 2026: who qualifies, zero down, no monthly mortgage insurance, the VA funding fee, and current VA rate trends."
 tags: ["va loans", "veterans", "first-time homebuyers", "mortgage rates", "veterans day"]
 keywords: ["VA home loan", "VA loan requirements", "VA funding fee", "VA loan rates"]
@@ -20,7 +21,7 @@ faq:
   - q: "Who doesn't have to pay the VA funding fee?"
     a: "Veterans receiving or eligible for VA disability compensation, eligible surviving spouses receiving DIC, and certain others such as qualifying Purple Heart recipients on active duty are exempt."
   - q: "Are VA loan rates lower than conventional rates?"
-    a: "Often. On October 20, 2026, Mortgage News Daily's index showed the 30-year VA at 7.04% versus 7.40% for a top-tier 30-year conventional loan. Your rate depends on your own profile."
+    a: "Often. On October 20, 2026, Mortgage News Daily's index showed the 30-year VA average running below the top-tier 30-year conventional average. Your rate depends on your own profile."
 ---
 
 **A VA home loan is a mortgage backed by the U.S. Department of Veterans Affairs for eligible veterans, service members, and some surviving spouses. Most borrowers can buy with no down payment and no monthly mortgage insurance. In exchange, most pay a one-time VA funding fee. This Veterans Day, here's how the benefit works and what it costs.**
@@ -30,7 +31,7 @@ faq:
 - **No down payment** is often required for borrowers with full entitlement.
 - **No monthly mortgage insurance**, ever. Most borrowers pay a one-time funding fee instead.
 - **Funding fee:** 2.15% of the loan for a first-time purchase with less than 5% down ([VA.gov](https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/)).
-- **Rates:** Mortgage News Daily's 30-year VA index was 7.04% on October 20, 2026.
+- **Rates:** Mortgage News Daily's 30-year VA index ran below the conventional 30-year on October 20, 2026.
 - Veterans with a service-connected disability rating are usually **exempt** from the funding fee.
 
 ## Why Veterans Day Is a Good Time to Talk About the VA Loan
@@ -72,7 +73,7 @@ According to [VA.gov](https://www.va.gov/housing-assistance/home-loans/funding-f
 | 5% or more | 1.5% | 1.5% |
 | 10% or more | 1.25% | 1.25% |
 
-**Example:** On a $300,000 first-time VA purchase with no money down, the funding fee would be 2.15%, or $6,450. You can pay it at closing or add it to the loan.
+**Example:** On a first-time VA purchase with no money down, the funding fee would be 2.15% of the loan amount. You can pay it at closing or add it to the loan.
 
 ### Who Is Exempt?
 
@@ -86,8 +87,8 @@ Sellers can pay some or all of your closing costs. The VA limits **seller conces
 
 Rates move every day, so treat these as a snapshot:
 
-- **Mortgage News Daily (Oct. 20, 2026):** 30-year VA at **7.04%**, 30-year FHA at 7.02%, and a top-tier 30-year conventional at 7.40% ([Mortgage News Daily](https://www.mortgagenewsdaily.com/)).
-- **Freddie Mac PMMS (week of Oct. 15, 2026):** The 30-year conventional average was **7.40%** ([Freddie Mac](https://www.freddiemac.com/pmms)).
+- **Mortgage News Daily (Oct. 20, 2026):** The 30-year VA and FHA indexes ran below a top-tier 30-year conventional loan ([Mortgage News Daily](https://www.mortgagenewsdaily.com/)).
+- **Freddie Mac PMMS (week of Oct. 15, 2026):** The 30-year conventional average held near recent highs ([Freddie Mac](https://www.freddiemac.com/pmms)).
 
 VA rates often run a bit below conventional rates. Your own rate will depend on your credit, loan amount, and other factors. Want to know why rates jump around so much? Read our explainer, [What Moves Mortgage Rates?](../what-moves-mortgage-rates/)
 
@@ -128,7 +129,7 @@ Veterans receiving or eligible for VA disability compensation, eligible survivin
 
 ### Are VA loan rates lower than conventional rates?
 
-Often. On October 20, 2026, Mortgage News Daily's index showed the 30-year VA at 7.04% versus 7.40% for a top-tier 30-year conventional loan. Your rate depends on your own profile.
+Often. On October 20, 2026, Mortgage News Daily's index showed the 30-year VA average running below the top-tier 30-year conventional average. Your rate depends on your own profile.
 
 ## Thank You for Your Service. Let's Talk VA Loans.
 

@@ -1,6 +1,7 @@
 ---
 title: "December 2026 Fed Meeting: What It Means for Mortgage Rates"
 date: 2026-12-01T06:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "The Fed meets Dec. 8-9, 2026, with a rate hike widely expected. Here's what the December Fed meeting could mean for mortgage rates, buyers and refinancers."
 tags: ["federal reserve", "mortgage rates", "fed meeting", "mortgage news", "rate lock", "2027 planning"]
 keywords: ["december 2026 fed meeting mortgage rates", "fed rate hike mortgage rates", "will mortgage rates go up in december 2026", "fomc december 2026", "should i lock my mortgage rate"]
@@ -12,26 +13,26 @@ faq:
   - q: "When is the Fed meeting in December 2026?"
     a: "The Federal Reserve's FOMC meets December 8-9, 2026. The policy statement and the Chair's press conference come on December 9, along with new economic projections."
   - q: "Will the Fed raise rates in December 2026?"
-    a: "Markets expect it. In late November, CME FedWatch priced about a 94%-95% chance of a quarter-point hike to 4.00%-4.25%, as reported by MarketWatch and Realtor.com. The decision isn't final until the vote."
+    a: "Markets expect it. In late November, CME FedWatch priced about a 94%-95% chance of a quarter-point hike, as reported by MarketWatch and Realtor.com. The decision isn't final until the vote."
   - q: "Will mortgage rates go up after the Fed meeting?"
     a: "Not necessarily. Mortgage rates follow longer-term bond yields, which already reflect an expected hike. The Fed's outlook for 2027 and new inflation data could matter more."
   - q: "What is the average mortgage rate right now?"
-    a: "Freddie Mac's 30-year fixed average was 7.21% on November 25, 2026, and Mortgage News Daily's daily index was 7.31% on November 30. Your rate depends on credit, down payment and loan type."
+    a: "In late November 2026, Freddie Mac's 30-year fixed average dipped from the week before, while Mortgage News Daily's daily index stayed near recent highs. Your rate depends on credit, down payment and loan type."
   - q: "Should I lock my mortgage rate before the Fed meeting?"
     a: "If you're closing soon and a higher payment would strain your budget, locking can reduce risk. Ask your loan officer about lock length and float-down options."
   - q: "What does the Fed's dot plot mean for mortgages?"
     a: "The dot plot shows where Fed officials expect short-term rates to go. If it signals more hikes in 2027, bond yields and mortgage rates could rise."
 ---
 
-**The December 2026 Fed meeting is set for December 8-9, and markets widely expect a quarter-point hike to a 4.00%-4.25% federal funds range. Mortgage rates don't follow the Fed directly, so the bigger risk for buyers is the Fed's message about 2027. Freddie Mac's 30-year average was 7.21% on November 25.**
+**The December 2026 Fed meeting is set for December 8-9, and markets widely expect a quarter-point hike in the federal funds range. Mortgage rates don't follow the Fed directly, so the bigger risk for buyers is the Fed's message about 2027. Freddie Mac's 30-year average dipped slightly the week of November 25 but stayed near recent highs.**
 
 If you plan to buy a home or refinance in the next few months, the Federal Reserve's last meeting of 2026 is worth watching. Here's what's on the calendar, what experts expect, and how to plan your mortgage around it without guessing.
 
 ## Key Takeaways
 
 - **The Fed's December meeting is December 8-9, 2026,** with a statement and press conference on December 9 and new economic projections ([Federal Reserve](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm)).
-- **A quarter-point hike is widely expected.** CME FedWatch showed roughly a 94%-95% chance of a move to 4.00%-4.25%, as reported by MarketWatch and Realtor.com in late November.
-- **Mortgage rates are already in the low 7s.** Freddie Mac's 30-year average was 7.21% on November 25, down from 7.28% a week earlier. Mortgage News Daily's daily index was 7.31% on November 30.
+- **A quarter-point hike is widely expected.** CME FedWatch showed roughly a 94%-95% chance of that move, as reported by MarketWatch and Realtor.com in late November.
+- **Mortgage rates are already elevated.** Freddie Mac's 30-year average dipped slightly the week of November 25 from the week before, and Mortgage News Daily's daily index stayed near recent highs at the end of November.
 - **Data around the meeting matters too:** the November jobs report (December 4) and the November inflation report (December 10).
 - **Plan with a range,** not a single number, and talk to a lender about lock timing.
 
@@ -39,13 +40,13 @@ If you plan to buy a home or refinance in the next few months, the Federal Reser
 
 The Federal Open Market Committee (FOMC) meets **Tuesday and Wednesday, December 8-9, 2026**. The policy statement comes out on Wednesday afternoon, followed by the Chair's press conference. This meeting also includes the **Summary of Economic Projections**, often called the "dot plot," which shows where Fed officials think rates are headed in 2027 and beyond.
 
-The **federal funds rate** is the short-term rate banks charge each other overnight. It was held at 3.75%-4.00% at the October 27-28 meeting, after a hike in September, according to Realtor.com's summary of the Fed minutes. For more on that meeting, see our [October 2026 Fed meeting recap](/posts/fed-meeting-october-2026-mortgage-rates/).
+The **federal funds rate** is the short-term rate banks charge each other overnight. It was held steady at the October 27-28 meeting, after a hike in September, according to Realtor.com's summary of the Fed minutes. For more on that meeting, see our [October 2026 Fed meeting recap](/posts/fed-meeting-october-2026-mortgage-rates/).
 
 ## Is the Fed Expected to Raise Rates in December?
 
 Most forecasters think so. In late November:
 
-- **CME FedWatch** priced about a 94%-95% chance of a quarter-point increase to 4.00%-4.25%, as reported by MarketWatch and Realtor.com.
+- **CME FedWatch** priced about a 94%-95% chance of a quarter-point increase, as reported by MarketWatch and Realtor.com.
 - **The October minutes**, released November 18, said almost all participants judged that further hikes would likely be appropriate if the economy tracked their outlook.
 - **A larger half-point move** was seen as unlikely, with markets pricing only about a 5% chance, per Realtor.com.
 
@@ -63,23 +64,23 @@ What can move rates on Fed day is the **message**:
 
 ## Where Are Mortgage Rates Right Now?
 
-| Survey | Date | 30-year fixed |
+| Survey | Date | 30-year fixed trend |
 |---|---|---|
-| Freddie Mac PMMS (weekly average) | Nov 25, 2026 | 7.21% |
-| Mortgage News Daily (daily index) | Nov 30, 2026 | 7.31% |
-| MBA (weekly, with 0.77 points) | Week reported Nov 25, 2026 | 7.38% |
+| Freddie Mac PMMS (weekly average) | Nov 25, 2026 | Dipped slightly from the week before |
+| Mortgage News Daily (daily index) | Nov 30, 2026 | Held near recent highs |
+| MBA (weekly survey) | Week reported Nov 25, 2026 | Stayed elevated |
 
-*Sources: [Freddie Mac PMMS](https://www.freddiemac.com/pmms); Mortgage News Daily rate survey table, accessed December 1, 2026. These are market averages, not offers.*
+*Sources: [Freddie Mac PMMS](https://www.freddiemac.com/pmms); Mortgage News Daily rate survey table, accessed December 1, 2026. These are market trends, not offers.*
 
-A year ago, Freddie Mac's 30-year average was 6.23%. The 15-year average was 6.54% on November 25.
+Rates are well above where they were a year ago, and the 15-year average remains below the 30-year.
 
 ## What Are Experts Saying About December Rates?
 
-Forecasts published in late November mostly point to rates staying in the 7% range:
+Forecasts published in late November mostly point to rates staying near current levels:
 
-- The **Mortgage Bankers Association** forecast a 7.3% fourth-quarter average for the 30-year rate and rates above 7% through 2027, as cited by MarketWatch.
-- **Fannie Mae** forecast a 7.2% fourth-quarter average, also per MarketWatch.
-- Several analysts quoted by MarketWatch expected low-to-mid 7% rates in December, with some volatility around the Fed and inflation reports.
+- The **Mortgage Bankers Association** expects the 30-year rate to stay elevated through the fourth quarter and through 2027, as cited by MarketWatch.
+- **Fannie Mae** also forecast a fourth-quarter average close to today's levels, per MarketWatch.
+- Several analysts quoted by MarketWatch expected December rates to stay near recent levels, with some volatility around the Fed and inflation reports.
 
 Forecasts change often, and none is a promise. Our [2027 mortgage rate forecast roundup](/posts/mortgage-rate-forecast-2027/) covers the longer view.
 
@@ -110,7 +111,7 @@ The Federal Reserve's FOMC meets December 8-9, 2026. The policy statement and th
 
 ### Will the Fed raise rates in December 2026?
 
-Markets expect it. In late November, CME FedWatch priced about a 94%-95% chance of a quarter-point hike to 4.00%-4.25%, as reported by MarketWatch and Realtor.com. The decision isn't final until the vote.
+Markets expect it. In late November, CME FedWatch priced about a 94%-95% chance of a quarter-point hike, as reported by MarketWatch and Realtor.com. The decision isn't final until the vote.
 
 ### Will mortgage rates go up after the Fed meeting?
 
@@ -118,7 +119,7 @@ Not necessarily. Mortgage rates follow longer-term bond yields, which already re
 
 ### What is the average mortgage rate right now?
 
-Freddie Mac's 30-year fixed average was 7.21% on November 25, 2026, and Mortgage News Daily's daily index was 7.31% on November 30. Your rate depends on credit, down payment and loan type.
+In late November 2026, Freddie Mac's 30-year fixed average dipped from the week before, while Mortgage News Daily's daily index stayed near recent highs. Your rate depends on credit, down payment and loan type.
 
 ### Should I lock my mortgage rate before the Fed meeting?
 

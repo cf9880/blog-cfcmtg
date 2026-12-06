@@ -1,6 +1,7 @@
 ---
 title: "Holiday Spending and Your Mortgage Approval: What to Know"
 date: 2026-11-12T06:45:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Can holiday spending hurt your mortgage approval? Learn how new credit, higher balances and cash gifts affect DTI and approval, plus a safe holiday plan."
 tags: ["mortgage approval", "holiday spending", "debt-to-income", "credit score", "first-time home buyer", "mortgage tips"]
 keywords: ["holiday spending mortgage approval", "new credit before closing", "debt-to-income ratio mortgage", "gift money down payment", "mortgage underwriting tips"]
@@ -31,7 +32,7 @@ The holiday season is here, and so are the sales. The National Retail Federation
 - **Keep card balances low.** Higher balances can lower your score and raise your minimum payments.
 - **Your DTI ratio matters.** For loans run through Fannie Mae's Desktop Underwriter, the maximum DTI is 50%, but lower is safer.
 - **Cash gifts for a down payment need a paper trail,** usually a signed gift letter and proof of transfer.
-- **Rates moved higher this week.** Mortgage News Daily's 30-year fixed index was 7.30% on November 10, 2026, after a hotter-than-expected inflation report.
+- **Rates moved higher this week.** Mortgage News Daily's 30-year fixed index rose on November 10, 2026, after a hotter-than-expected inflation report.
 
 ## How Does Holiday Spending Affect Mortgage Approval?
 
@@ -51,13 +52,13 @@ Here's a simple example. It's an illustration only, not a quote or approval:
 
 | Item | Before the holidays | After a new store card |
 |---|---|---|
-| Gross monthly income | $8,000 | $8,000 |
-| New house payment (all-in) | $2,900 | $2,900 |
-| Car and student loan payments | $650 | $650 |
-| New store card minimum payment | $0 | $150 |
+| Gross monthly income | Same | Same |
+| New house payment (all-in) | Same | Same |
+| Car and student loan payments | Same | Same |
+| New store card minimum payment | None | A small new monthly minimum |
 | **DTI** | **44.4%** | **46.3%** |
 
-A $150 minimum payment might not feel like much. But if you were close to a program's limit, it could shrink the loan amount you qualify for, or change your loan terms.
+A small minimum payment might not feel like much. But if you were close to a program's limit, it could shrink the loan amount you qualify for, or change your loan terms.
 
 ## Can Lenders See New Debt After I'm Preapproved?
 
@@ -89,16 +90,15 @@ Rules on who can give and how much you must contribute yourself vary by loan typ
 
 Rates rose after the October Consumer Price Index came in hotter than expected on November 10. Here are the latest readings:
 
-| Measure | Latest reading |
+| Measure | Latest trend |
 |---|---|
-| Mortgage News Daily 30-year fixed (Nov. 10, 2026) | 7.30% |
-| Mortgage News Daily 15-year fixed (Nov. 10, 2026) | 6.92% |
-| Mortgage News Daily 30-year FHA (Nov. 10, 2026) | 6.89% |
-| Freddie Mac 30-year fixed (week of Nov. 5, 2026) | 7.18% |
+| Mortgage News Daily 30-year fixed (Nov. 10, 2026) | Rose after the inflation report |
+| Mortgage News Daily 15-year fixed and 30-year FHA (Nov. 10, 2026) | Below the 30-year conventional index, but also higher |
+| Freddie Mac 30-year fixed (week of Nov. 5, 2026) | Eased for a third straight week before the jump |
 
-*Sources: [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates) and [Freddie Mac PMMS](https://www.freddiemac.com/pmms). Market averages, not offers.*
+*Sources: [Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates) and [Freddie Mac PMMS](https://www.freddiemac.com/pmms). Market trends, not offers.*
 
-At 7.30%, principal and interest on a $400,000, 30-year loan would be about $2,742 per month, before taxes and insurance. That's an example, not a rate quote. If you're already under contract, read our [rate lock guide](/posts/mortgage-rate-lock-guide-november-2026/), and for the bigger picture, see [what moves mortgage rates](/posts/what-moves-mortgage-rates/).
+Even a small rate move changes your monthly principal and interest, so it pays to know your numbers before you shop. If you're already under contract, read our [rate lock guide](/posts/mortgage-rate-lock-guide-november-2026/), and for the bigger picture, see [what moves mortgage rates](/posts/what-moves-mortgage-rates/).
 
 ## How Can I Enjoy the Holidays and Still Buy a Home?
 

@@ -1,6 +1,7 @@
 ---
 title: "Why Real Estate Investors Choose Coastal Funding DSCR Loans"
 date: 2026-11-15T07:15:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Why do real estate investors choose Coastal Funding? DSCR loans qualify on rental income, work in 40+ states, and a broker can compare loan programs."
 tags: ["DSCR", "real estate investors", "investment property", "rental property", "mortgage broker", "Coastal Funding"]
 keywords: ["why real estate investors choose Coastal Funding", "DSCR loan for investors", "investment property mortgage", "rental property financing", "best mortgage company for investors"]
@@ -78,7 +79,7 @@ If you already have a rental, a DSCR cash-out refinance is another way some inve
 
 ## How Do Today's Rates Fit an Investor's Plan?
 
-Freddie Mac's Primary Mortgage Market Survey for November 12, 2026, put the average 30-year fixed conventional rate at **7.11%**, the fourth straight weekly decline and the lowest level in seven weeks. The 15-year average was **6.45%**. Those figures are for conventional, conforming purchase loans, not DSCR pricing. Investor loans are typically priced higher than owner-occupied loans. Use the weekly average as market context, then compare actual Loan Estimates on the property you want to buy.
+Freddie Mac's Primary Mortgage Market Survey for November 12, 2026, showed the average 30-year fixed conventional rate falling for the fourth straight week to its lowest level in seven weeks, with the 15-year average also lower. Those averages are for conventional, conforming purchase loans, not DSCR pricing. Investor loans are typically priced higher than owner-occupied loans. Use the weekly average as market context, then compare actual Loan Estimates on the property you want to buy.
 
 ## How Do I Get Started?
 

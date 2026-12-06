@@ -1,6 +1,7 @@
 ---
 title: "When to Lock Your Mortgage Rate: November 2026 Guide"
 date: 2026-11-03T06:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "When should you lock your mortgage rate? How rate locks work, lock lengths, float-downs and the November 2026 dates that could move rates before you close."
 tags: ["mortgage rates", "rate lock", "home buying", "refinance", "november 2026"]
 keywords: ["when to lock mortgage rate", "mortgage rate lock", "rate lock november 2026", "how long is a rate lock", "mortgage rate float down"]
@@ -21,13 +22,13 @@ faq:
     a: "The Fed sets short-term rates, not mortgage rates, but its decisions and outlook can move the bond market. Mortgage rates often react before and after Fed meetings. No one can predict the direction with certainty."
 ---
 
-**The best time to lock your mortgage rate is once you have an accepted offer and a payment you're comfortable with. Nobody can reliably predict next week's rates. In November 2026, the 30-year fixed averages about 7.2% to 7.3%, and the Fed meets again December 8-9, so pick a lock that covers your closing date.**
+**The best time to lock your mortgage rate is once you have an accepted offer and a payment you're comfortable with. Nobody can reliably predict next week's rates. In November 2026, 30-year fixed rates are near a six-week low but still above last year, and the Fed meets again December 8-9, so pick a lock that covers your closing date.**
 
 A mortgage rate lock is a promise from a lender to hold a specific rate and price for a set period while your loan is processed. This guide covers how locks work, how long to lock, and the dates on this month's calendar that could move rates before you close.
 
 ## Key Takeaways
 
-- **Rates are near a six-week low, but still above last year.** Freddie Mac's 30-year average was 7.24% on October 29, 2026, compared with 6.17% a year earlier.
+- **Rates are near a six-week low, but still above last year.** Freddie Mac's 30-year average eased in late October 2026 but stayed well above its level a year earlier.
 - **A lock protects you from increases** during the lock period. Most locks run 30 to 60 days, and longer locks usually cost a little more.
 - **Lock for your real closing date,** plus a buffer for Thanksgiving week and year-end closing traffic.
 - **Ask about float-down options and extension fees** before you lock, not after.
@@ -43,28 +44,27 @@ The [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/ask-c
 
 Here's where rates stood heading into this week:
 
-| Measure | Rate | Source and date |
+| Measure | Trend | Source and date |
 |---|---|---|
-| 30-year fixed (weekly average) | 7.24% | Freddie Mac PMMS, Oct. 29, 2026 |
-| 15-year fixed (weekly average) | 6.60% | Freddie Mac PMMS, Oct. 29, 2026 |
-| 30-year fixed (daily index) | 7.27% | Mortgage News Daily, Nov. 2, 2026 |
-| FHA 30-year (daily index) | 6.91% | Mortgage News Daily, Nov. 2, 2026 |
-| VA 30-year (daily index) | 6.92% | Mortgage News Daily, Nov. 2, 2026 |
+| 30-year fixed (weekly average) | Dipped from the week before | Freddie Mac PMMS, Oct. 29, 2026 |
+| 15-year fixed (weekly average) | Below the 30-year average | Freddie Mac PMMS, Oct. 29, 2026 |
+| 30-year fixed (daily index) | Tied its lowest level since September 23 | Mortgage News Daily, Nov. 2, 2026 |
+| FHA and VA 30-year (daily index) | Below the conventional 30-year | Mortgage News Daily, Nov. 2, 2026 |
 
-Mortgage News Daily's 7.27% reading on November 2 tied its lowest level since September 23. Its 52-week range runs from 5.99% to 7.61%. Freddie Mac's 30-year average dipped from 7.32% the week before. These are averages, not quotes. Your rate depends on your credit, down payment, loan type, and points.
+Even at that recent low, Mortgage News Daily's 30-year index sat near the top of its 52-week range. These are market trends, not quotes. Your rate depends on your credit, down payment, loan type, and points.
 
 ## Should I Lock Now or Float?
 
 Floating means waiting to lock in hopes of a lower rate. It can pay off, but it's a bet. Rates respond to inflation, jobs data, bond markets, and the Federal Reserve. For background, read [what moves mortgage rates](/posts/what-moves-mortgage-rates/).
 
-The Fed held its target range at 3.75% to 4.00% on [October 28](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm). Two voting members preferred a quarter-point increase, and the statement said inflation "remains elevated." That split is a reason for caution if you plan to float. We covered that meeting in our [October Fed recap](/posts/fed-meeting-october-2026-mortgage-rates/).
+The Fed held its target range steady on [October 28](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm). Two voting members preferred a quarter-point increase, and the statement said inflation "remains elevated." That split is a reason for caution if you plan to float. We covered that meeting in our [October Fed recap](/posts/fed-meeting-october-2026-mortgage-rates/).
 
 A simple rule of thumb:
 
 - **Lock** if today's payment fits your budget and a rate increase would hurt your approval or your comfort.
 - **Consider floating** only if you can absorb a higher rate and have time before closing.
 
-What does a small move cost? On a $400,000 30-year loan, principal and interest is about $2,734 at 7.27%. At 7.52% it's about $2,802, or roughly $68 more each month. These figures are illustrations, not quotes.
+What does a small move cost? Even a modest rate increase raises your monthly principal and interest for the life of a fixed-rate loan, and on a larger loan the difference adds up quickly. Ask your loan officer to show you what a small move would mean for your loan amount.
 
 ## How Long Should a Mortgage Rate Lock Be?
 
@@ -115,7 +115,7 @@ The Fed sets short-term rates, not mortgage rates, but its decisions and outlook
 
 ## Lock With Confidence Before the Holidays
 
-Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)** or visit **[www.cfcmtg.com](https://www.cfcmtg.com/)**. We're available 9 a.m. to 9 p.m., seven days a week, to compare rates and lock terms from multiple lenders so you can choose the right time to lock.
+Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)** or visit **[www.cfcmtg.com](https://www.cfcmtg.com/)**. We're available 9 a.m. to 9 p.m., seven days a week, to compare loan options and lock terms from multiple lenders so you can choose the right time to lock.
 
 ## About Coastal Funding Corporation
 

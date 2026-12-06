@@ -1,6 +1,7 @@
 ---
 title: "HELOC vs. Cash-Out Refinance: Which Is Better in 2026?"
 date: 2026-11-01T18:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "HELOC or cash-out refinance? Compare 2026 rates, costs, and payments, and learn when keeping your low first-mortgage rate makes a HELOC the smarter move."
 tags: ["heloc", "cash-out refinance", "home equity", "refinancing", "mortgage rates"]
 keywords: ["heloc vs cash-out refinance", "cash-out refinance 2026", "heloc rates 2026", "tap home equity", "keep low mortgage rate"]
@@ -10,26 +11,26 @@ image_alt: "Two-story suburban home with a lit remodeled kitchen at golden hour 
 draft: false
 faq:
   - q: "Is a HELOC better than a cash-out refinance in 2026?"
-    a: "Often, if your current first-mortgage rate is well below today's averages of about 7.2% to 7.3%. A HELOC keeps that low rate in place. A cash-out refinance can be better if your rate is already near today's level or you want one fixed payment."
+    a: "Often, if your current first-mortgage rate is well below today's averages. A HELOC keeps that low rate in place. A cash-out refinance can be better if your rate is already near today's level or you want one fixed payment."
   - q: "What is the average HELOC rate right now?"
-    a: "Bankrate's national average HELOC rate was 7.36% as of October 28, 2026. Your rate depends on credit, combined loan-to-value, and the lender."
+    a: "There's no single HELOC rate. In late October 2026, Bankrate's national HELOC average was running close to 30-year fixed mortgage averages. Your rate depends on credit, combined loan-to-value, and the lender."
   - q: "How much cash can I take out with a cash-out refinance?"
     a: "Conventional cash-out refinances on a one-unit primary residence are generally limited to 80% of the home's value, minus what you owe. FHA and VA programs have their own limits."
   - q: "Does a HELOC rate change?"
-    a: "Most HELOCs have variable rates tied to the prime rate, which was 7.00% in late October 2026. Some lenders offer an option to fix part of your balance."
+    a: "Most HELOCs have variable rates tied to the prime rate, which moves with the Fed's benchmark rate. Some lenders offer an option to fix part of your balance."
   - q: "Does Coastal Funding offer HELOCs?"
     a: "Yes. Coastal Funding Corporation helps homeowners compare HELOCs and cash-out refinances from multiple lenders on primary residences in Florida, South Carolina, and Tennessee."
 ---
 
 **A HELOC is usually the better choice in late 2026 if your current mortgage rate is well below today's rates, because it leaves that first mortgage untouched. A cash-out refinance can make more sense if your rate is already near today's level, you want one fixed payment, or you need a large lump sum.**
 
-With 30-year rates above 7% and many homeowners holding loans from earlier, cheaper years, the way you borrow against your equity matters as much as how much you borrow. Here's how the two options compare right now.
+With 30-year rates near recent highs and many homeowners holding loans from earlier, cheaper years, the way you borrow against your equity matters as much as how much you borrow. Here's how the two options compare right now.
 
 ## Key Takeaways
 
-- **Rates today:** Freddie Mac's 30-year average was 7.24% on October 29, 2026, and Bankrate's national average HELOC rate was 7.36% on October 28.
+- **Rates today:** Freddie Mac's 30-year average stayed well above year-earlier levels in late October 2026, and Bankrate's national HELOC average was running close to it.
 - **A cash-out refi replaces your whole mortgage** at today's rate. A HELOC adds a second loan and keeps your first one as is.
-- **HELOCs are usually variable** and tied to the prime rate, which is 7.00% after the Fed's September 2026 hike.
+- **HELOCs are usually variable** and tied to the prime rate, which rose after the Fed's September 2026 hike.
 - **Cash-out refis bring full closing costs** on the entire new balance. HELOC costs are often lower, but terms vary by lender.
 - **Run the blended math** before you decide. The lower rate on paper isn't always the lower total cost.
 
@@ -41,23 +42,23 @@ A **home equity line of credit (HELOC)** is a separate, second loan secured by y
 
 ## What Are HELOC and Cash-Out Refinance Rates Right Now?
 
-| Measure | Latest reading |
+| Measure | Late October 2026 trend |
 |---|---|
-| Freddie Mac 30-year fixed (Oct 29, 2026) | 7.24% (6.17% a year ago) |
-| Freddie Mac 15-year fixed (Oct 29, 2026) | 6.60% |
-| Mortgage News Daily 30-year fixed (Oct 30, 2026) | 7.27% |
-| Bankrate national average HELOC (Oct 28, 2026) | 7.36% |
-| Prime rate | 7.00% |
+| Freddie Mac 30-year fixed (Oct 29, 2026) | Near a six-week low, but well above a year ago |
+| Freddie Mac 15-year fixed (Oct 29, 2026) | Below the 30-year average |
+| Mortgage News Daily 30-year fixed (Oct 30, 2026) | Close to Freddie Mac's weekly average |
+| Bankrate national average HELOC (Oct 28, 2026) | Running close to 30-year fixed averages |
+| Prime rate | Higher after the Fed's September hike |
 
-*Sources: [Freddie Mac PMMS](https://www.freddiemac.com/pmms), Mortgage News Daily, Bankrate. These are market averages, not offers.*
+*Sources: [Freddie Mac PMMS](https://www.freddiemac.com/pmms), Mortgage News Daily, Bankrate. These are market trends, not offers.*
 
-The Federal Reserve held its benchmark rate at 3.75% to 4.00% on October 28, 2026, and two officials voted for a hike. Because HELOCs usually track prime, another Fed hike would raise HELOC payments. For more on what drives rates, see [what moves mortgage rates](/posts/what-moves-mortgage-rates/) and our recap of the [October 2026 Fed meeting](/posts/fed-meeting-october-2026-mortgage-rates/).
+The Federal Reserve held its benchmark rate steady on October 28, 2026, and two officials voted for a hike. Because HELOCs usually track prime, another Fed hike would raise HELOC payments. For more on what drives rates, see [what moves mortgage rates](/posts/what-moves-mortgage-rates/) and our recap of the [October 2026 Fed meeting](/posts/fed-meeting-october-2026-mortgage-rates/).
 
 ## When Does a HELOC Make More Sense?
 
 A HELOC often wins when:
 
-- **Your first mortgage rate is low.** Keeping a loan at 3% to 5% untouched can save far more than any rate difference on the new money.
+- **Your first mortgage rate is low.** Keeping a loan from the low-rate years untouched can save far more than any rate difference on the new money.
 - **You need money in stages,** such as a remodel paid out over several months. You pay interest only on what you draw.
 - **The amount is modest** compared with your total mortgage balance.
 - **You plan to pay it down quickly,** for example with a bonus or the sale of another property.
@@ -77,14 +78,14 @@ Conventional cash-out refinances on a one-unit primary home are generally capped
 
 ## What Does the Math Look Like?
 
-Here's a simple example. Say your home is worth $450,000, you owe $250,000 at 4.0%, and your principal and interest payment is $1,450. You want $60,000.
+Here's how to think it through. Say your home is worth $450,000, you owe $250,000 on a loan from the low-rate years, and you want $60,000.
 
-| Option | New monthly cost (principal and interest) |
+| Option | What happens to your payment |
 |---|---|
-| Cash-out refi to $310,000 at 7.27%, 30 years | About $2,119 total |
-| Keep first mortgage + $60,000 HELOC at 7.36%, interest-only draw period | About $1,450 + $368 = $1,818 total |
+| Cash-out refi to $310,000, 30 years | Your whole balance, including the $250,000 you already owe, moves to today's higher rate |
+| Keep first mortgage + $60,000 HELOC, interest-only draw period | Your first payment stays the same, and you add a smaller payment on just the $60,000 |
 
-In this example, the HELOC costs about $300 less per month, and you keep your 4.0% rate on the $250,000. HELOC payments rise once repayment begins, or if prime goes up, so compare the full timeline. Rates here are market averages for illustration, not a quote.
+When your current rate is well below today's averages, the HELOC route often costs less each month because only the new money is at today's rate. HELOC payments rise once repayment begins, or if prime goes up, so compare the full timeline. Ask your loan officer to run both options side by side with real numbers for your situation.
 
 ## What About Closing Costs and Taxes?
 
@@ -100,11 +101,11 @@ A broker can price both options side by side across multiple lenders, including 
 
 ### Is a HELOC better than a cash-out refinance in 2026?
 
-Often, if your current first-mortgage rate is well below today's averages of about 7.2% to 7.3%. A HELOC keeps that low rate in place. A cash-out refinance can be better if your rate is already near today's level or you want one fixed payment.
+Often, if your current first-mortgage rate is well below today's averages. A HELOC keeps that low rate in place. A cash-out refinance can be better if your rate is already near today's level or you want one fixed payment.
 
 ### What is the average HELOC rate right now?
 
-Bankrate's national average HELOC rate was 7.36% as of October 28, 2026. Your rate depends on credit, combined loan-to-value, and the lender.
+There's no single HELOC rate. In late October 2026, Bankrate's national HELOC average was running close to 30-year fixed mortgage averages. Your rate depends on credit, combined loan-to-value, and the lender.
 
 ### How much cash can I take out with a cash-out refinance?
 
@@ -112,7 +113,7 @@ Conventional cash-out refinances on a one-unit primary residence are generally l
 
 ### Does a HELOC rate change?
 
-Most HELOCs have variable rates tied to the prime rate, which was 7.00% in late October 2026. Some lenders offer an option to fix part of your balance.
+Most HELOCs have variable rates tied to the prime rate, which moves with the Fed's benchmark rate. Some lenders offer an option to fix part of your balance.
 
 ### Does Coastal Funding offer HELOCs?
 

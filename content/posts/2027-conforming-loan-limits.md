@@ -1,6 +1,7 @@
 ---
 title: "2027 Conforming Loan Limits: What Buyers Should Know Now"
 date: 2026-11-19T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "2027 conforming loan limits aren't official yet. Here's how FHFA sets them, what early lender limits mean, and how to plan a purchase near the line."
 tags: ["conforming loan limits", "2027 loan limits", "jumbo loans", "conventional loans", "home buying", "mortgage news"]
 keywords: ["2027 conforming loan limits", "conforming loan limit 2027", "FHFA loan limit announcement", "jumbo vs conforming loan", "early 2027 loan limits lenders"]
@@ -31,7 +32,7 @@ If you're shopping for a home this winter, or your loan amount sits near the lin
 - **The 2027 figure is not official.** FHFA ties it to the change in its House Price Index from Q3 2025 to Q3 2026.
 - **More than 50 lenders** are offering early limits of $845,000, $847,440 or $850,000, according to National Mortgage Professional.
 - **FHA limits follow.** HUD typically announces new FHA limits after FHFA.
-- **Rates are still above 7%.** Freddie Mac's 30-year average was 7.11% on November 12, 2026.
+- **Rates are easing but still elevated.** Freddie Mac's 30-year average fell for a fourth straight week in mid-November 2026.
 
 ## What Is a Conforming Loan Limit?
 
@@ -79,7 +80,7 @@ HUD sets FHA's floor at 65% of the conforming limit and its ceiling at 150%. For
 
 ## What Are Mortgage Rates Doing Right Now?
 
-Rates matter as much as limits. Freddie Mac's Primary Mortgage Market Survey put the 30-year fixed average at **7.11%** on November 12, 2026, the fourth weekly decline in a row, versus 6.24% a year earlier. Mortgage News Daily's daily index for a top-tier 30-year fixed was **7.46%** on November 18, 2026, and its commentary noted that the second half of November "can be fairly random for rates" because of holiday trading. Freddie Mac's next weekly survey is due today at noon Eastern.
+Rates matter as much as limits. Freddie Mac's Primary Mortgage Market Survey showed the 30-year fixed average easing for the fourth week in a row on November 12, 2026, though it remained well above where it stood a year earlier. Mortgage News Daily's daily index stayed near recent highs in mid-November, and its commentary noted that the second half of November "can be fairly random for rates" because of holiday trading. Freddie Mac's next weekly survey is due today at noon Eastern.
 
 Our guides on [what moves mortgage rates](/posts/what-moves-mortgage-rates/) and [when to lock your rate](/posts/mortgage-rate-lock-guide-november-2026/) explain how to time a lock.
 

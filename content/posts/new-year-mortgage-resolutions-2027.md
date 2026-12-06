@@ -1,6 +1,7 @@
 ---
 title: "New Year's Mortgage Resolutions for 2027: 7 Smart Moves"
 date: 2026-11-28T13:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "New Year's mortgage resolutions for 2027: check your credit, drop PMI, review escrow, plan a refinance or purchase, and use 2027 forecasts to set goals."
 tags: ["mortgage tips", "new year", "homeowners", "credit score", "pmi", "refinance", "2027 housing"]
 keywords: ["new year mortgage resolutions", "mortgage goals 2027", "how to remove pmi", "check credit before buying a home", "2027 mortgage rate forecast"]
@@ -14,20 +15,20 @@ faq:
   - q: "When can I remove PMI on a conventional loan?"
     a: "You can request PMI cancellation when your balance reaches 80% of the home's original value, and it generally ends automatically at 78%, according to the CFPB."
   - q: "What will mortgage rates be in 2027?"
-    a: "Fannie Mae's November 2026 forecast projects a 7.2% average 30-year fixed rate in 2027, and the MBA expects 7.2% easing to 7.1% by late 2027. Forecasts can change."
+    a: "Fannie Mae's November 2026 forecast expects 30-year fixed rates in 2027 to stay close to today's levels, and the MBA expects only a slight easing by late 2027. Forecasts can change."
   - q: "How often can I check my credit report for free?"
     a: "You can get free weekly credit reports from Equifax, Experian and TransUnion at AnnualCreditReport.com."
   - q: "Should I get preapproved in January?"
     a: "If you plan to buy in 2027, a January preapproval shows what you can afford and helps you act quickly when you find the right home."
 ---
 
-**The best New Year's mortgage resolutions for 2027 are simple: check your credit reports, build savings, ask about removing PMI, review your escrow and insurance, compare refinance math, and get preapproved if you plan to buy. Forecasts call for rates near 7% in 2027, so a plan matters more than timing.**
+**The best New Year's mortgage resolutions for 2027 are simple: check your credit reports, build savings, ask about removing PMI, review your escrow and insurance, compare refinance math, and get preapproved if you plan to buy. Forecasts call for rates near today's levels in 2027, so a plan matters more than timing.**
 
 A new year is a natural time to look at your biggest monthly bill. Whether you own a home or plan to buy one, these seven resolutions can save money and stress in 2027.
 
 ## Key Takeaways
 
-- **Rates are expected to stay near current levels.** Fannie Mae's November 2026 forecast projects a 7.2% average 30-year fixed rate in 2027, and the MBA sees 7.2% easing to 7.1% by late 2027.
+- **Rates are expected to stay near current levels.** Fannie Mae's November 2026 forecast expects 30-year fixed rates in 2027 to stay close to today's levels, and the MBA expects only a slight easing by late 2027.
 - **Free credit reports** are available every week at AnnualCreditReport.com.
 - **PMI can come off.** You can ask to cancel it at 80% of your home's original value, and it ends automatically at 78% under federal law for most conventional loans.
 - **2027 loan limits are higher.** The one-unit conforming limit for most of the country rises to $855,400.
@@ -64,7 +65,7 @@ Rates change daily with the bond market and economic news. Our explainer on [wha
 
 ## Should You Wait for Lower Rates in 2027?
 
-Forecasts are not promises. Fannie Mae and the MBA both expect 2027 rates to land close to where they are now; Freddie Mac's 30-year average was 7.21% on November 25, 2026. Instead of trying to time the market, focus on what you control: credit, savings and a home you can afford. See our full [2027 mortgage rate forecast](/posts/mortgage-rate-forecast-2027/).
+Forecasts are not promises. Fannie Mae and the MBA both expect 2027 rates to land close to where they are now; Freddie Mac's 30-year average dipped slightly in late November 2026 but stayed near recent highs. Instead of trying to time the market, focus on what you control: credit, savings and a home you can afford. See our full [2027 mortgage rate forecast](/posts/mortgage-rate-forecast-2027/).
 
 ## How Can a Mortgage Broker Help You Keep These Resolutions?
 
@@ -82,7 +83,7 @@ You can request PMI cancellation when your balance reaches 80% of the home's ori
 
 ### What will mortgage rates be in 2027?
 
-Fannie Mae's November 2026 forecast projects a 7.2% average 30-year fixed rate in 2027, and the MBA expects 7.2% easing to 7.1% by late 2027. Forecasts can change.
+Fannie Mae's November 2026 forecast expects 30-year fixed rates in 2027 to stay close to today's levels, and the MBA expects only a slight easing by late 2027. Forecasts can change.
 
 ### How often can I check my credit report for free?
 

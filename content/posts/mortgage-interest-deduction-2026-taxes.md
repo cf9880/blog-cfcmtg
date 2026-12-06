@@ -1,6 +1,7 @@
 ---
 title: "Mortgage Interest Deduction 2026: Year-End Tax Checklist"
 date: 2026-11-05T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Mortgage interest deduction 2026: new standard deduction, $750,000 debt limit, PMI deduction return, $40,400 SALT cap and a year-end checklist for owners."
 tags: ["mortgage interest deduction", "taxes", "homeowners", "pmi", "year-end planning"]
 keywords: ["mortgage interest deduction 2026", "is pmi tax deductible 2026", "mortgage tax deductions", "salt cap 2026", "form 1098 mortgage interest"]
@@ -39,7 +40,7 @@ You can deduct qualified mortgage interest only if you itemize on Schedule A. Pe
 
 The debt can be on your main home and one second home. Your lender reports the interest you paid on **Form 1098**, which usually arrives by the end of January.
 
-**How much interest is that?** On a $400,000, 30-year fixed loan at 7.22% (Mortgage News Daily's average on November 4, 2026), the first year's interest is about **$28,750**. That's an illustrative example, not a quote. Interest is front-loaded, so newer loans produce the largest deductions.
+**How much interest is that?** Check box 1 of your Form 1098 for the exact figure. Interest is front-loaded, so in the early years of a loan most of each payment goes to interest, and newer loans produce the largest deductions.
 
 ## Is PMI Tax Deductible in 2026?
 
@@ -81,7 +82,7 @@ If you're weighing a HELOC for a 2027 renovation, see our [HELOC vs. cash-out re
 3. **Gather closing documents** if you bought or refinanced in 2026. Points you paid on a purchase may be deductible, and the closing disclosure shows them.
 4. **Total your property taxes.** Count only taxes actually paid in 2026.
 5. **Track home improvements.** Receipts can matter for HELOC interest and for your cost basis when you sell.
-6. **Review your rate.** Rates moved a lot this year. Freddie Mac's 30-year average was 7.24% on October 29, 2026, up from 6.17% a year earlier. If you're deciding when to act, our [rate lock guide](/posts/mortgage-rate-lock-guide-november-2026/) and [what moves mortgage rates](/posts/what-moves-mortgage-rates/) can help.
+6. **Review your rate.** Rates moved a lot this year. Freddie Mac's 30-year average in late October 2026 was well above where it stood a year earlier. If you're deciding when to act, our [rate lock guide](/posts/mortgage-rate-lock-guide-november-2026/) and [what moves mortgage rates](/posts/what-moves-mortgage-rates/) can help.
 
 ## Should Taxes Drive Your Mortgage Decision?
 

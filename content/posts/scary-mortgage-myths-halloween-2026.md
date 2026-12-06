@@ -1,7 +1,7 @@
 ---
 title: "5 Scary Mortgage Myths Busted This Halloween (2026)"
 date: 2026-10-18
-lastmod: 2026-10-21T07:00:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Halloween mortgage myths busted: the truth about down payments, credit, preapproval and rates, plus the October 2026 mortgage rate update for buyers."
 tags: ["halloween", "mortgage myths", "mortgage rates", "first-time homebuyers", "fha", "va", "dscr"]
 keywords: ["mortgage myths", "down payment myths", "mortgage rates October 2026", "first-time homebuyer tips"]
@@ -11,7 +11,7 @@ image_alt: "Cozy house at dusk with jack-o'-lanterns on the porch steps, for a H
 draft: false
 faq:
   - q: "What is the average 30-year mortgage rate right now?"
-    a: "Freddie Mac reported the 30-year fixed-rate mortgage averaged 7.40% for the week ending October 15, 2026. Your rate depends on your credit, down payment, loan type, and other factors."
+    a: "Freddie Mac reported the 30-year fixed-rate mortgage average held steady near recent highs for the week ending October 15, 2026. Your rate depends on your credit, down payment, loan type, and other factors."
   - q: "How much do I need for a down payment?"
     a: "It depends on the program. Conventional loans can start at 3% down, FHA at 3.5%, and eligible VA and USDA borrowers may qualify with no down payment."
   - q: "Is fall a good time to buy a house?"
@@ -31,15 +31,15 @@ faq:
 - **You don't need 20% down.** Conventional loans can start at 3%, FHA at 3.5%, and eligible VA and USDA borrowers may put 0% down.
 - **Credit doesn't have to be perfect.** FHA guidelines are built to be flexible.
 - **Rate shopping won't haunt your credit.** Multiple mortgage inquiries in a short window generally count as one.
-- **Rates:** Freddie Mac's 30-year average was 7.40% the week of October 15, 2026.
+- **Rates:** Freddie Mac's 30-year average held steady near recent highs the week of October 15, 2026.
 - **Investors** may qualify on rental income with a DSCR loan.
 
 Halloween is the one time of year when a little fright is fun. Buying a home shouldn't be scary, though. Below, we bust five of the most common mortgage myths, share where rates stand, and lay out the tricks and treats of buying a home this fall.
 
 ## Where Do Mortgage Rates Stand in Mid-October 2026?
 
-- **Freddie Mac PMMS:** The 30-year fixed-rate mortgage averaged **7.40%** as of October 15, 2026, unchanged from the prior week. A year earlier it averaged 6.27%. The 15-year fixed averaged **6.71%**, down from 6.73% the prior week. ([Freddie Mac](https://www.freddiemac.com/pmms))
-- **Mortgage News Daily:** The daily index for a top-tier 30-year fixed was **7.37%** on October 16, 2026, after a sharp drop over the previous week brought rates to roughly three-week lows. On the same day, MND's index showed 30-year FHA at 6.99% and 30-year VA at 7.01%. ([Mortgage News Daily](https://www.mortgagenewsdaily.com/))
+- **Freddie Mac PMMS:** The 30-year fixed-rate mortgage average was unchanged from the prior week as of October 15, 2026, and well above its level a year earlier. The 15-year fixed average edged down slightly. ([Freddie Mac](https://www.freddiemac.com/pmms))
+- **Mortgage News Daily:** A sharp drop over the previous week brought its daily 30-year fixed index to roughly three-week lows on October 16, 2026. FHA and VA indexes ran slightly below the conventional 30-year. ([Mortgage News Daily](https://www.mortgagenewsdaily.com/))
 
 **The takeaway:** Rates are higher than they were a year ago, and they've been moving around a lot from day to day. That's exactly why your loan program, credit profile, and timing matter. A licensed loan officer can show you real options for your own situation. Averages are just averages. Curious why rates swing so much? Read [What Moves Mortgage Rates?](../what-moves-mortgage-rates/)
 
@@ -97,7 +97,7 @@ We help with primary-residence purchases and refinances in Florida, South Caroli
 
 ### What is the average 30-year mortgage rate right now?
 
-Freddie Mac reported the 30-year fixed-rate mortgage averaged 7.40% for the week ending October 15, 2026. Your rate depends on your credit, down payment, loan type, and other factors.
+Freddie Mac reported the 30-year fixed-rate mortgage average held steady near recent highs for the week ending October 15, 2026. Your rate depends on your credit, down payment, loan type, and other factors.
 
 ### How much do I need for a down payment?
 

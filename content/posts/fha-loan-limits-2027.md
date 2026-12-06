@@ -1,6 +1,7 @@
 ---
 title: "2027 FHA Loan Limits: New Floor, Ceiling and What It Means"
 date: 2026-12-03T06:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "FHA's 2027 loan limits are out: $556,010 floor and $1,283,100 ceiling for one-unit homes. See what changed, when it starts and what it means for buyers."
 tags: ["fha loans", "fha loan limits", "2027 loan limits", "first-time home buyers", "mortgage news", "multifamily"]
 keywords: ["2027 fha loan limits", "fha loan limit 2027", "fha floor and ceiling 2027", "fha loan limits by county", "fha 2-4 unit loan limits 2027"]
@@ -85,7 +86,7 @@ Keep in mind that a loan limit is not an approval amount. Your income, debts, cr
 
 ## How Do FHA Rates Compare Right Now?
 
-Rates move daily, and your rate depends on your credit, down payment and the loan. As a market reference, **Mortgage News Daily's** survey showed a 30-year FHA average of **7.05%** on December 2, 2026, compared with **7.45%** for a 30-year conventional loan. Freddie Mac's weekly average for 30-year conventional loans was **7.21%** on November 25, 2026 ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)).
+Rates move daily, and your rate depends on your credit, down payment and the loan. As a market reference, **Mortgage News Daily's** survey on December 2, 2026 showed the 30-year FHA average running below the 30-year conventional average. Freddie Mac's weekly average for 30-year conventional loans stayed near recent highs in late November 2026 ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)).
 
 These are market averages, not quotes or offers. FHA loans also carry **mortgage insurance premiums** (an upfront premium and an annual premium), so compare the full monthly payment and closing costs, not just the rate. For the bigger picture, see our [2027 mortgage rate forecast roundup](/posts/mortgage-rate-forecast-2027/).
 

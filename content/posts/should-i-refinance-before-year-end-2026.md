@@ -1,7 +1,8 @@
 ---
 title: "Should I Refinance Before Year-End 2026? Who It Helps"
 date: 2026-11-10T06:45:00-06:00
-description: "Should you refinance before year-end 2026? Rates are 7.18% after three weekly drops. See who benefits, break-even math and options like dropping FHA MIP."
+lastmod: 2026-12-06T13:00:00-06:00
+description: "Should you refinance before year-end 2026? Rates have eased for three weeks. See who benefits, break-even math and options like dropping FHA MIP."
 tags: ["refinance", "mortgage rates", "year-end", "fha mip", "homeowners"]
 keywords: ["should I refinance before year-end", "refinance november 2026", "mortgage refinance break-even", "remove fha mortgage insurance refinance", "mortgage rates this week"]
 author: "Coastal Funding Corporation"
@@ -10,46 +11,46 @@ image_alt: "Family home at dusk in late November with warm window light, early h
 draft: false
 faq:
   - q: "Should I refinance before the end of 2026?"
-    a: "It depends on your current rate and goals. A refinance is more likely to pay off if your rate is near 7.5% or higher, or if you want to remove FHA mortgage insurance, end PMI, or replace an ARM. Run the break-even math first."
+    a: "It depends on your current rate and goals. A refinance is more likely to pay off if your rate is well above today's averages, such as a loan made near the late-2023 peak, or if you want to remove FHA mortgage insurance, end PMI, or replace an ARM. Run the break-even math first."
   - q: "What are mortgage rates right now?"
-    a: "Freddie Mac's 30-year fixed average was 7.18% on November 5, 2026, the third straight weekly decline. Mortgage News Daily's daily average was also 7.18% on November 9."
+    a: "Freddie Mac's 30-year fixed average fell for the third straight week on November 5, 2026, and Mortgage News Daily said on November 9 that rates had reached their lowest levels in more than a month. Rates are still higher than a year ago."
   - q: "How do I calculate my refinance break-even point?"
-    a: "Divide your total closing costs by your monthly savings. For example, $5,000 in costs and $146 in monthly savings equals about 34 months to break even."
+    a: "Divide your total closing costs by your monthly savings. The result is the number of months it takes for the savings to cover the costs."
   - q: "Can I refinance to get rid of FHA mortgage insurance?"
     a: "Often, yes. If you have about 20% equity and qualify, a conventional refinance can remove FHA mortgage insurance. Compare the new rate and costs to make sure it saves money."
   - q: "Will mortgage rates drop in December 2026?"
     a: "No one can say for sure. Rates follow bond yields, inflation data, and the Fed's outlook. The Fed's next meeting is December 8-9, 2026."
 ---
 
-**Should you refinance before year-end 2026? For many homeowners, a simple rate-and-term refinance won't pay off right now, because today's 7.18% average is above where many loans were made. But a refinance can still help if your rate is near 7.5% or higher, if you want to drop FHA mortgage insurance or PMI, or if an ARM is about to reset.**
+**Should you refinance before year-end 2026? For many homeowners, a simple rate-and-term refinance won't pay off right now, because today's average rate is above where many loans were made. But a refinance can still help if your rate is well above today's averages, if you want to drop FHA mortgage insurance or PMI, or if an ARM is about to reset.**
 
 Mortgage rates have eased for three straight weeks, and the holidays are a natural time to review your household budget. Here's a clear way to decide whether a refinance belongs on your year-end to-do list.
 
 ## Key Takeaways
 
-- **Rates are easing but still high.** Freddie Mac's 30-year average was 7.18% on November 5, 2026, down from 7.40% in early October, but up from 6.22% a year earlier.
-- **Rate-and-term refinances work best for higher-rate loans.** Freddie Mac's weekly average peaked at 7.79% in October 2023, and 2024's high was 7.22%.
+- **Rates are easing but still high.** Freddie Mac's 30-year average on November 5, 2026 was below its early-October level but above where it stood a year earlier.
+- **Rate-and-term refinances work best for higher-rate loans.** Freddie Mac's weekly average peaked in October 2023, above today's level.
 - **There are other reasons to refinance:** removing FHA mortgage insurance, ending PMI, fixing an ARM, removing a co-borrower, or changing your term.
 - **Know your break-even point.** Divide closing costs by monthly savings.
 - **Watch December 8-9.** The Fed's next meeting could move markets.
 
 ## Where Are Mortgage Rates Right Now?
 
-| Source | Date | 30-year fixed | 15-year fixed |
-|---|---|---|---|
-| Freddie Mac PMMS (weekly) | Nov. 5, 2026 | 7.18% | 6.57% |
-| Mortgage News Daily (daily) | Nov. 9, 2026 | 7.18% | 6.83% |
-| MBA (weekly) | Nov. 4, 2026 | 7.30% | 6.76% |
+| Source | Date | 30-year fixed trend |
+|---|---|---|
+| Freddie Mac PMMS (weekly) | Nov. 5, 2026 | Third straight weekly decline |
+| Mortgage News Daily (daily) | Nov. 9, 2026 | Lowest level in more than a month |
+| MBA (weekly) | Nov. 4, 2026 | Still elevated |
 
-Mortgage News Daily also showed 6.82% for 30-year FHA loans and 6.83% for 30-year VA loans on November 9. In its commentary that day, it said rates had reached their lowest levels in more than a month after a stock market sell-off the prior Thursday.
+Mortgage News Daily's FHA and VA indexes ran below the conventional 30-year on November 9. In its commentary that day, it said rates had reached their lowest levels in more than a month after a stock market sell-off the prior Thursday.
 
-The Federal Reserve held its target range at 3.75% to 4.00% on October 28, 2026, in a 10-2 vote. The two dissenters wanted a hike. Mortgage rates follow longer-term bond yields more than the Fed's rate, so what the Fed signals in December matters. Our guide to [what moves mortgage rates](/posts/what-moves-mortgage-rates/) explains the link.
+The Federal Reserve held its target range steady on October 28, 2026, in a 10-2 vote. The two dissenters wanted a hike. Mortgage rates follow longer-term bond yields more than the Fed's rate, so what the Fed signals in December matters. Our guide to [what moves mortgage rates](/posts/what-moves-mortgage-rates/) explains the link.
 
 ## Who Might Benefit From Refinancing Now?
 
-### 1. Homeowners with a rate near 7.5% or higher
+### 1. Homeowners with a rate well above today's averages
 
-Freddie Mac's data shows the 30-year average topped 7.5% in parts of late 2023, with a peak of 7.79% on October 26, 2023. If you locked near that peak, today's rates may already offer savings.
+Freddie Mac's data shows the 30-year average peaked on October 26, 2023, above today's level. If you locked near that peak, today's rates may already offer savings.
 
 ### 2. FHA borrowers who want to drop mortgage insurance
 
@@ -75,13 +76,13 @@ If you already have a VA or FHA loan at a higher rate, a VA Interest Rate Reduct
 
 **Break-even** is how long it takes for your monthly savings to cover your closing costs.
 
-**Example:** You owe $350,000 at 7.79% on a 30-year loan. Your principal and interest are about $2,517 per month. At 7.18%, a new 30-year loan on the same balance would be about $2,371. That saves about $146 a month. If closing costs were $5,000, your break-even would be about 34 months.
+**How it works:** Add up the closing costs on the new loan, then compare your current principal-and-interest payment with the new one. Divide the costs by the monthly savings. If the savings would cover the costs in about three years, your break-even point is about 36 months.
 
-If you plan to stay longer than that, the refinance may make sense. If you might move sooner, it may not. Remember that restarting a 30-year term can raise your total interest even when the monthly payment drops. These are illustrations, not quotes.
+If you plan to stay longer than that, the refinance may make sense. If you might move sooner, it may not. Remember that restarting a 30-year term can raise your total interest even when the monthly payment drops. Your loan officer can run this math with real figures for your loan.
 
 ## What About Cash-Out Refinancing?
 
-If you mainly need cash for a project or to pay off debt, compare a cash-out refinance with a HELOC. If your current rate is well below 7%, a HELOC usually lets you keep it. Bankrate's national average HELOC rate was 7.49% on November 4, 2026. Our [HELOC vs. cash-out refinance guide](/posts/heloc-vs-cash-out-refinance-2026/) walks through the math.
+If you mainly need cash for a project or to pay off debt, compare a cash-out refinance with a HELOC. If your current rate is well below today's averages, a HELOC usually lets you keep it. HELOC rates are usually variable and vary by lender. Our [HELOC vs. cash-out refinance guide](/posts/heloc-vs-cash-out-refinance-2026/) walks through the math.
 
 ## Is There a Tax Angle to Refinancing Before Year-End?
 
@@ -100,15 +101,15 @@ Points you pay on a refinance are usually deducted over the life of the loan rat
 
 ### Should I refinance before the end of 2026?
 
-It depends on your current rate and goals. A refinance is more likely to pay off if your rate is near 7.5% or higher, or if you want to remove FHA mortgage insurance, end PMI, or replace an ARM. Run the break-even math first.
+It depends on your current rate and goals. A refinance is more likely to pay off if your rate is well above today's averages, such as a loan made near the late-2023 peak, or if you want to remove FHA mortgage insurance, end PMI, or replace an ARM. Run the break-even math first.
 
 ### What are mortgage rates right now?
 
-Freddie Mac's 30-year fixed average was 7.18% on November 5, 2026, the third straight weekly decline. Mortgage News Daily's daily average was also 7.18% on November 9.
+Freddie Mac's 30-year fixed average fell for the third straight week on November 5, 2026, and Mortgage News Daily said on November 9 that rates had reached their lowest levels in more than a month. Rates are still higher than a year ago.
 
 ### How do I calculate my refinance break-even point?
 
-Divide your total closing costs by your monthly savings. For example, $5,000 in costs and $146 in monthly savings equals about 34 months to break even.
+Divide your total closing costs by your monthly savings. The result is the number of months it takes for the savings to cover the costs.
 
 ### Can I refinance to get rid of FHA mortgage insurance?
 

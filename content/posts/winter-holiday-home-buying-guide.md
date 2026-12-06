@@ -1,6 +1,7 @@
 ---
 title: "Buying a Home in Winter: 2026 Holiday Home Buying Guide"
 date: 2026-10-26T20:30:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Is buying a home in winter smart? See holiday-season market data, today's mortgage rates, negotiation tips and how to close before year-end."
 tags: ["winter home buying", "holiday home buying", "mortgage rates", "first-time homebuyers", "closing costs", "housing market"]
 keywords: ["buying a home in winter", "holiday home buying tips", "best time to buy a house", "closing on a house before the end of the year", "winter housing market 2026"]
@@ -14,7 +15,7 @@ faq:
   - q: "Do home prices go down in the winter?"
     a: "Usually only a little. NAR's national median existing-home price was $405,400 in December 2025, up 0.4% from a year earlier. Winter's advantage is mostly less competition and better terms, not a big price drop."
   - q: "What are mortgage rates right now?"
-    a: "Mortgage News Daily's 30-year fixed index was 7.33% on October 26, 2026, and Freddie Mac's weekly average was 7.32% on October 22, 2026. Your rate depends on your credit, down payment, loan type and the day you lock."
+    a: "In late October 2026, Mortgage News Daily's 30-year fixed index was near its lowest level in more than a month, and Freddie Mac's weekly average eased slightly, though both stayed well above a year earlier. Your rate depends on your credit, down payment, loan type and the day you lock."
   - q: "What can I negotiate when buying a house over the holidays?"
     a: "Common asks include seller-paid closing costs, a rate buydown, repairs or a repair credit, a flexible closing date, and appliances. Motivated winter sellers may be more open to these, but nothing is guaranteed."
   - q: "Can I close on a house before the end of the year?"
@@ -32,7 +33,7 @@ Here's what the national numbers say, how today's mortgage rates fit in, and how
 - **Less competition:** NAR's median days on market rose to **39 in December 2025**, from 35 in December 2024 ([NAR REALTORS® Confidence Index](https://cms.nar.realtor/sites/default/files/2026-01/2025-12-realtors-confidence-index-01-21-2026.pdf)).
 - **Prices held steady:** The national median existing-home price was **$405,400** in December 2025, up just 0.4% from a year earlier.
 - **More homes to choose from now:** U.S. inventory hit **1.60 million** homes in September 2026, a **4.8-month supply**.
-- **Rates today:** Mortgage News Daily's 30-year fixed index was **7.33%** on Oct. 26, 2026, near its lowest level in more than a month.
+- **Rates today:** Mortgage News Daily's 30-year fixed index was near its lowest level in more than a month on Oct. 26, 2026.
 - **Start now:** A preapproval before Thanksgiving makes a December closing far more realistic.
 
 ## Is Winter a Good Time to Buy a House?
@@ -72,8 +73,8 @@ Realtor.com called that the highest inventory level since November 2019. NAR Chi
 
 Rates are higher than a year ago but have eased from recent highs:
 
-- **Mortgage News Daily** daily index, Oct. 26, 2026: **7.33%** 30-year fixed, **6.99%** 15-year fixed, **6.96%** 30-year FHA, **6.98%** 30-year VA, and **7.60%** 30-year jumbo ([Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates)).
-- **Freddie Mac** weekly average, Oct. 22, 2026: **7.32%** 30-year fixed, down from 7.40% the week before, versus **6.19%** a year earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)).
+- **Mortgage News Daily** daily index, Oct. 26, 2026: the 30-year fixed was near a one-month low; 15-year fixed, FHA and VA ran a bit lower, and jumbo ran a bit higher ([Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates)).
+- **Freddie Mac** weekly average, Oct. 22, 2026: the 30-year fixed eased from the week before but stayed well above a year earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)).
 
 These are national averages, not quotes. Your rate depends on credit score, down payment, loan type, and the day you lock. Curious why rates move day to day? Read [what moves mortgage rates](/posts/what-moves-mortgage-rates/).
 
@@ -82,7 +83,7 @@ These are national averages, not quotes. Your rate depends on credit score, down
 When a home has been listed for a while, sellers are often more flexible. Ask your agent about:
 
 1. **Seller-paid closing costs** to lower your cash to close
-2. **A temporary or permanent rate buydown**, which can soften a 7%-plus rate
+2. **A temporary or permanent rate buydown**, which can soften today's higher rates
 3. **Repairs or a repair credit** after inspection
 4. **A closing date that fits you**, such as early January
 5. **Appliances or furnishings** left with the home
@@ -138,7 +139,7 @@ Usually only a little. NAR's national median existing-home price was $405,400 in
 
 ### What are mortgage rates right now?
 
-Mortgage News Daily's 30-year fixed index was 7.33% on October 26, 2026, and Freddie Mac's weekly average was 7.32% on October 22, 2026. Your rate depends on your credit, down payment, loan type and the day you lock.
+In late October 2026, Mortgage News Daily's 30-year fixed index was near its lowest level in more than a month, and Freddie Mac's weekly average eased slightly, though both stayed well above a year earlier. Your rate depends on your credit, down payment, loan type and the day you lock.
 
 ### What can I negotiate when buying a house over the holidays?
 

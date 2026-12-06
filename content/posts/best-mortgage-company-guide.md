@@ -1,7 +1,7 @@
 ---
 title: "Best Mortgage Company? How Home Buyers and Owners Choose"
 date: 2026-10-22T15:30:00-05:00
-lastmod: 2026-10-22T15:30:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Looking for the best mortgage company for buying or refinancing? Use this checklist, questions to ask, and loan options from Coastal Funding (NMLS 103035)."
 tags: ["best mortgage company", "best mortgage lender", "mortgage broker near me", "how to choose a mortgage lender", "refinance lender", "questions to ask a mortgage lender", "mortgage company near me"]
 author: "Coastal Funding Corporation"
@@ -17,7 +17,7 @@ faq:
   - q: "What questions should I ask a mortgage lender?"
     a: "Ask which loan programs fit you, the rate and APR, total lender fees, how long the rate lock lasts, how long closing usually takes, who will service the loan, and how they'll keep you updated."
   - q: "Should current homeowners refinance in 2026?"
-    a: "It depends on your goal. With Freddie Mac's 30-year average at 7.32% on Oct. 22, 2026, a refinance often makes more sense to remove mortgage insurance, switch from an adjustable rate, or take cash out than to simply lower the rate. Run the break-even math first."
+    a: "It depends on your goal. With Freddie Mac's 30-year average well above year-earlier levels in late October 2026, a refinance often makes more sense to remove mortgage insurance, switch from an adjustable rate, or take cash out than to simply lower the rate. Run the break-even math first."
   - q: "How long does it take to close a mortgage?"
     a: "Many purchase loans close in about 30 to 45 days once you're under contract. Appraisal, title, insurance, and how quickly documents come in can speed it up or slow it down."
   - q: "What loan options does Coastal Funding offer?"
@@ -35,7 +35,7 @@ Whether you're buying your first home, moving up, or a current homeowner thinkin
 - **Look at APR and fees,** not just the headline rate.
 - **Verify the license** on [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).
 - **Brokers compare multiple lenders;** banks offer only their own loans.
-- **Rates this week:** Freddie Mac's 30-year average was **7.32%** on Oct. 22, 2026, down from 7.40% a week earlier (6.19% a year ago).
+- **Rates this week:** Freddie Mac's 30-year average eased slightly in late October 2026 but stayed well above where it was a year ago.
 - **Homeowners:** refinance for a clear reason, such as dropping mortgage insurance or taking cash out, and do the break-even math.
 
 ## What makes the best mortgage company?
@@ -102,7 +102,7 @@ Coastal Funding offers primary-home loans in **Florida, South Carolina, and Tenn
 
 ## What should current homeowners know about refinancing?
 
-Rates are higher than a year ago: Freddie Mac's 30-year average was **7.32%** on Oct. 22, 2026, versus **6.19%** a year earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). So a simple "lower my rate" refinance won't make sense for many homeowners right now. But a refinance can still help if you want to:
+Rates are higher than a year ago: Freddie Mac's 30-year average in late October 2026 was well above its level a year earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). So a simple "lower my rate" refinance won't make sense for many homeowners right now. But a refinance can still help if you want to:
 
 - **Drop mortgage insurance** by moving from FHA to conventional once you have enough equity.
 - **Switch from an adjustable rate** to a fixed rate before an adjustment.
@@ -121,4 +121,4 @@ Call **(833) 457-6500** or visit [www.cfcmtg.com](https://www.cfcmtg.com/) to ge
 
 *Sources: Freddie Mac PMMS, Oct. 22, 2026; FHFA 2026 conforming loan limits; Consumer Financial Protection Bureau; Fannie Mae "What to ask your mortgage lender"; National Association of REALTORS® "Questions to Ask When Choosing a Lender." Timelines are typical estimates, not guarantees.*
 
-*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification.*
+*Coastal Funding Corporation · NMLS 103035 · Equal Housing Opportunity · This is not a commitment to lend. Rates, programs, and terms are subject to change and borrower qualification. General information only, not a quote or offer of credit from Coastal Funding Corporation.*
