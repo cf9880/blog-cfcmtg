@@ -86,7 +86,7 @@ Your mortgage requires homeowners insurance for this reason: it protects both yo
 
 ## What If You Want to Upgrade Your Home's Safety?
 
-Hard-wired, interconnected smoke alarms, new electrical outlets, or a safer fireplace insert can add real peace of mind. Some homeowners pay for upgrades with home equity. Our article on [HELOC vs. cash-out refinance](/posts/heloc-vs-cash-out-refinance-2026/) explains how each option works.
+Hard-wired, interconnected smoke alarms, new electrical outlets, or a safer fireplace insert can add real peace of mind. Some homeowners pay for upgrades with [home equity](https://www.cfcmtg.com/heloc). Our article on [HELOC vs. cash-out refinance](/posts/heloc-vs-cash-out-refinance-2026/) explains how each option works.
 
 ## Frequently Asked Questions
 

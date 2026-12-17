@@ -26,7 +26,7 @@ faq:
 
 **The Federal Reserve meets October 27–28, 2026, and most forecasters expect it to hold its benchmark rate steady on Wednesday. That decision does not set mortgage rates directly. Mortgage rates are already well above last year's levels, and what the Fed signals about December may matter more than this week's vote.**
 
-If you plan to buy, refinance, or tap equity before the end of the year, here is what to watch this week and what you can do now, without trying to guess the headlines.
+If you plan to [buy](https://www.cfcmtg.com/purchase), [refinance](https://www.cfcmtg.com/refinance), or tap equity before the end of the year, here is what to watch this week and what you can do now, without trying to guess the headlines.
 
 ## Key Takeaways
 
@@ -89,7 +89,7 @@ Don't open new cards, finance furniture, or move large sums without a paper trai
 
 ## Should Homeowners Refinance or Wait?
 
-With rates near recent highs, most owners who locked in lower rates in past years won't benefit from a standard rate-and-term refinance today. If you need cash for a project, compare a home equity line of credit or a home equity loan with a cash-out refinance. Keep in mind that HELOC rates usually rise when the Fed raises rates. If you bought within the past year at a rate near today's highs, ask us to set a target rate and watch it for you.
+With rates near recent highs, most owners who locked in lower rates in past years won't benefit from a standard rate-and-term refinance today. If you need cash for a project, compare a [home equity line of credit](https://www.cfcmtg.com/heloc) or a home equity loan with a cash-out refinance. Keep in mind that HELOC rates usually rise when the Fed raises rates. If you bought within the past year at a rate near today's highs, ask us to set a target rate and watch it for you.
 
 ## Frequently Asked Questions
 

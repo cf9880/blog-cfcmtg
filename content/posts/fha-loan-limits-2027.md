@@ -26,7 +26,7 @@ faq:
 
 **The 2027 FHA loan limits were announced on December 2, 2026. For a one-unit home, the low-cost "floor" rises to $556,010 and the high-cost "ceiling" rises to $1,283,100, about 2.7% higher than 2026. The new limits apply to FHA case numbers assigned from January 1 through December 31, 2027.**
 
-If you're planning to buy with an FHA loan in 2027, the government just raised the maximum you can borrow in most of the country. Here's what changed, how the limits work, and how to use them when you plan your purchase.
+If you're planning to buy with an [FHA loan](https://www.cfcmtg.com/fha) in 2027, the government just raised the maximum you can borrow in most of the country. Here's what changed, how the limits work, and how to use them when you plan your purchase.
 
 ## Key Takeaways
 
@@ -98,7 +98,7 @@ These are market averages, not quotes or offers. FHA loans also carry **mortgage
 
 ## Is FHA the Right Loan for You?
 
-FHA isn't the only path. Depending on your situation, a conventional loan with a low down payment, a VA loan for eligible service members and veterans, or a USDA loan in eligible areas may cost less over time. A mortgage broker can price several options side by side. Our guide to [mortgage brokers vs. banks](/posts/mortgage-broker-vs-bank/) explains how that comparison works.
+FHA isn't the only path. Depending on your situation, a [conventional loan](https://www.cfcmtg.com/conventional) with a low down payment, a [VA loan](https://www.cfcmtg.com/va) for eligible service members and veterans, or a USDA loan in eligible areas may cost less over time. A mortgage broker can price several options side by side. Our guide to [mortgage brokers vs. banks](/posts/mortgage-broker-vs-bank/) explains how that comparison works.
 
 ## Frequently Asked Questions
 

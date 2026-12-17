@@ -34,7 +34,7 @@ faq:
 
 ## Does the Federal Reserve Set Mortgage Rates?
 
-No. The Fed sets the **federal funds rate**, the rate banks charge each other for overnight loans. That rate affects things like credit cards and home equity lines of credit more directly.
+No. The Fed sets the **federal funds rate**, the rate banks charge each other for overnight loans. That rate affects things like credit cards and [home equity lines of credit](https://www.cfcmtg.com/heloc) more directly.
 
 Mortgage rates are long-term rates. They're tied to what investors will pay for **mortgage-backed securities**, which are bundles of home loans sold to investors. When investors want a higher return on those bonds, mortgage rates go up.
 

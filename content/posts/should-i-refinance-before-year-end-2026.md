@@ -22,7 +22,7 @@ faq:
     a: "No one can say for sure. Rates follow bond yields, inflation data, and the Fed's outlook. The Fed's next meeting is December 8-9, 2026."
 ---
 
-**Should you refinance before year-end 2026? For many homeowners, a simple rate-and-term refinance won't pay off right now, because today's average rate is above where many loans were made. But a refinance can still help if your rate is well above today's averages, if you want to drop FHA mortgage insurance or PMI, or if an ARM is about to reset.**
+**Should you refinance before year-end 2026? For many homeowners, a simple rate-and-term refinance won't pay off right now, because today's average rate is above where many loans were made. But a [refinance](https://www.cfcmtg.com/refinance) can still help if your rate is well above today's averages, if you want to drop FHA mortgage insurance or PMI, or if an ARM is about to reset.**
 
 Mortgage rates have eased for three straight weeks, and the holidays are a natural time to review your household budget. Here's a clear way to decide whether a refinance belongs on your year-end to-do list.
 
@@ -82,7 +82,7 @@ If you plan to stay longer than that, the refinance may make sense. If you might
 
 ## What About Cash-Out Refinancing?
 
-If you mainly need cash for a project or to pay off debt, compare a cash-out refinance with a HELOC. If your current rate is well below today's averages, a HELOC usually lets you keep it. HELOC rates are usually variable and vary by lender. Our [HELOC vs. cash-out refinance guide](/posts/heloc-vs-cash-out-refinance-2026/) walks through the math.
+If you mainly need cash for a project or to pay off debt, compare a cash-out refinance with a [HELOC](https://www.cfcmtg.com/heloc). If your current rate is well below today's averages, a HELOC usually lets you keep it. HELOC rates are usually variable and vary by lender. Our [HELOC vs. cash-out refinance guide](/posts/heloc-vs-cash-out-refinance-2026/) walks through the math.
 
 ## Is There a Tax Angle to Refinancing Before Year-End?
 
@@ -93,7 +93,7 @@ Points you pay on a refinance are usually deducted over the life of the loan rat
 1. **Pull your current statement** and note your rate, balance, and any mortgage insurance.
 2. **Estimate your home's value** to see your equity.
 3. **Check your credit** and avoid new debt before you apply.
-4. **Gather documents:** pay stubs, W-2s, tax returns, bank statements, and homeowners insurance.
+4. **Gather documents** (see our [mortgage document checklist](https://www.cfcmtg.com/checklist)): pay stubs, W-2s, tax returns, bank statements, and homeowners insurance.
 5. **Plan around the holidays.** Appraisers, title companies, and underwriters often have shorter schedules in late December.
 6. **Know your lock options.** Our [rate lock guide](/posts/mortgage-rate-lock-guide-november-2026/) explains lock length and float-downs.
 

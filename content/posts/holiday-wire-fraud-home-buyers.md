@@ -55,7 +55,7 @@ If you are trying to close this month, read our guide on [whether there's still 
 
 ## How Can Home Buyers Protect Their Closing Funds?
 
-1. **Get wiring instructions in person or by a verified call.** At the start of your purchase, ask your title company or closing attorney how they will send instructions.
+1. **Get wiring instructions in person or by a verified call.** At the start of your [purchase](https://www.cfcmtg.com/purchase), ask your title company or closing attorney how they will send instructions.
 2. **Call to confirm every time.** Use a phone number from the company's official website or your purchase contract, never one in the email.
 3. **Treat any change as a scam until proven otherwise.** Legitimate offices almost never switch banks the day before closing.
 4. **Slow down.** Pressure to "wire within the hour" is a warning sign.

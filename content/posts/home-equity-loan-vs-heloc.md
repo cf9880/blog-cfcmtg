@@ -45,7 +45,7 @@ Home equity loans tend to work well when:
 
 ## What Is a HELOC?
 
-A **HELOC** (home equity line of credit) works more like a credit card that is secured by your home. The lender approves a maximum line. During the **draw period**, you borrow only what you need, when you need it, and you pay interest only on the amount you've drawn. After the draw period ends, the **repayment period** begins and you pay back principal and interest. Most HELOCs carry a variable rate tied to an index, so your payment can change over time.
+A **[HELOC](https://www.cfcmtg.com/heloc)** (home equity line of credit) works more like a credit card that is secured by your home. The lender approves a maximum line. During the **draw period**, you borrow only what you need, when you need it, and you pay interest only on the amount you've drawn. After the draw period ends, the **repayment period** begins and you pay back principal and interest. Most HELOCs carry a variable rate tied to an index, so your payment can change over time.
 
 HELOCs tend to fit when:
 
@@ -89,7 +89,7 @@ If you're planning a big purchase soon, be careful with new credit over the holi
 2. **Can my budget handle a payment that might change** (HELOC), or do I need a fixed amount?
 3. **What happens when a HELOC's draw period ends?** Know how the payment will change.
 4. **Are there closing costs, annual charges or early-closure charges?** Ask for every cost in writing and read your disclosures.
-5. **Is a cash-out refinance worth comparing?** Sometimes replacing the first mortgage makes more sense; sometimes it doesn't.
+5. **Is a [cash-out refinance](https://www.cfcmtg.com/refinance) worth comparing?** Sometimes replacing the first mortgage makes more sense; sometimes it doesn't.
 
 Working with a mortgage broker lets you compare loan options from multiple lenders in one place. Our post on a [mortgage broker vs. a bank](/posts/mortgage-broker-vs-bank/) explains how that works.
 

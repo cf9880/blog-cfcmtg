@@ -76,7 +76,7 @@ Our guide to [holiday spending during mortgage approval](/posts/holiday-spending
 
 ## When Should You Talk to a Lender?
 
-Before you move the money. A short call helps you decide where to deposit it and what to keep. Coastal Funding compares programs from multiple lenders, so we can show you how your bonus changes your options, from conventional and FHA to VA, USDA and jumbo loans.
+Before you move the money. A short call helps you decide where to deposit it and what to keep. Coastal Funding compares programs from multiple lenders, so we can show you how your bonus changes your options, from [conventional](https://www.cfcmtg.com/conventional) and [FHA](https://www.cfcmtg.com/fha) to VA, USDA and jumbo loans.
 
 ## Frequently Asked Questions
 

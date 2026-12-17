@@ -71,7 +71,7 @@ Itemized deductions usually come from mortgage interest, mortgage insurance, sta
 
 ## Does HELOC Interest Count?
 
-Only in some cases. HELOC or home equity loan interest is deductible when you use the money to **buy, build, or substantially improve** the home that secures the loan. Interest on money used for credit cards, cars, or tuition doesn't qualify. The combined balance of all qualifying loans still counts toward the $750,000 limit.
+Only in some cases. [HELOC](https://www.cfcmtg.com/heloc) or home equity loan interest is deductible when you use the money to **buy, build, or substantially improve** the home that secures the loan. Interest on money used for credit cards, cars, or tuition doesn't qualify. The combined balance of all qualifying loans still counts toward the $750,000 limit.
 
 If you're weighing a HELOC for a 2027 renovation, see our [HELOC vs. cash-out refinance comparison](/posts/heloc-vs-cash-out-refinance-2026/).
 
@@ -79,7 +79,7 @@ If you're weighing a HELOC for a 2027 renovation, see our [HELOC vs. cash-out re
 
 1. **Look up your year-to-date interest** in your lender's online portal so you're not surprised in January.
 2. **Ask whether a January payment counts.** Interest is generally deductible in the year you pay it. Paying January's bill in December may add one month of interest to 2026. Check with your tax preparer first.
-3. **Gather closing documents** if you bought or refinanced in 2026. Points you paid on a purchase may be deductible, and the closing disclosure shows them.
+3. **Gather closing documents** if you bought or [refinanced](https://www.cfcmtg.com/refinance) in 2026. Points you paid on a purchase may be deductible, and the closing disclosure shows them.
 4. **Total your property taxes.** Count only taxes actually paid in 2026.
 5. **Track home improvements.** Receipts can matter for HELOC interest and for your cost basis when you sell.
 6. **Review your rate.** Rates moved a lot this year. Freddie Mac's 30-year average in late October 2026 was well above where it stood a year earlier. If you're deciding when to act, our [rate lock guide](/posts/mortgage-rate-lock-guide-november-2026/) and [what moves mortgage rates](/posts/what-moves-mortgage-rates/) can help.

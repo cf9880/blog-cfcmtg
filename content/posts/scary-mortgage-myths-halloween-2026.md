@@ -45,7 +45,7 @@ Halloween is the one time of year when a little fright is fun. Buying a home sho
 
 ## Myth #1: "You Need 20% Down to Buy a Home"
 
-**Busted.** A 20% down payment lets you skip mortgage insurance on a conventional loan, but it isn't required. Some conventional programs allow as little as 3% down for qualified buyers. FHA loans allow 3.5% down with a qualifying credit score. Eligible veterans and service members may qualify for VA loans with no down payment (see our [VA home loan guide](../va-home-loan-guide-veterans-day/)), and USDA loans offer zero-down financing in eligible areas.
+**Busted.** A 20% down payment lets you skip mortgage insurance on a conventional loan, but it isn't required. Some conventional programs allow as little as 3% down for qualified buyers. [FHA loans](https://www.cfcmtg.com/fha) allow 3.5% down with a qualifying credit score. Eligible veterans and service members may qualify for VA loans with no down payment (see our [VA home loan guide](../va-home-loan-guide-veterans-day/)), and USDA loans offer zero-down financing in eligible areas.
 
 ## Myth #2: "Your Credit Has to Be Perfect"
 
@@ -61,7 +61,7 @@ Halloween is the one time of year when a little fright is fun. Buying a home sho
 
 ## Myth #5: "Investment Property Loans Require Tax Returns Showing Big Income"
 
-**Not always.** **DSCR (Debt Service Coverage Ratio) loans** are mainly qualified on the property's rental income compared with its housing payment, not your personal income. That makes them popular with real estate investors and self-employed borrowers. Learn more in [What Is a DSCR Loan?](../dscr-loan-guide/)
+**Not always.** **[DSCR (Debt Service Coverage Ratio) loans](https://www.cfcmtg.com/dscr)** are mainly qualified on the property's rental income compared with its housing payment, not your personal income. That makes them popular with real estate investors and self-employed borrowers. Learn more in [What Is a DSCR Loan?](../dscr-loan-guide/)
 
 ## What Are the Tricks and Treats of Buying a Home This Fall?
 

@@ -45,7 +45,7 @@ Holiday spending can drain savings. Set an automatic transfer each payday. Buyer
 
 ### 3. Ask whether you can drop PMI
 
-**Private mortgage insurance (PMI)** protects the lender when you put less than 20% down on a conventional loan. Under the Homeowners Protection Act, you can request cancellation when your balance reaches 80% of the home's original value, and it generally ends automatically at 78%, according to the Consumer Financial Protection Bureau. Extra payments can get you there faster. FHA mortgage insurance follows different rules.
+**Private mortgage insurance (PMI)** protects the lender when you put less than 20% down on a [conventional loan](https://www.cfcmtg.com/conventional). Under the Homeowners Protection Act, you can request cancellation when your balance reaches 80% of the home's original value, and it generally ends automatically at 78%, according to the Consumer Financial Protection Bureau. Extra payments can get you there faster. FHA mortgage insurance follows different rules.
 
 ### 4. Review escrow and insurance
 
@@ -53,11 +53,11 @@ Look at your annual escrow statement. If your insurance premium jumped, shop for
 
 ### 5. Run the refinance math
 
-A refinance only makes sense if the savings beat the costs within the time you plan to stay. Our guide on [whether to refinance](/posts/should-i-refinance-before-year-end-2026/) walks through break-even math. If you want cash for projects, compare a [HELOC vs. a cash-out refinance](/posts/heloc-vs-cash-out-refinance-2026/).
+A refinance only makes sense if the savings beat the costs within the time you plan to stay. Our guide on [whether to refinance](/posts/should-i-refinance-before-year-end-2026/) (and our [refinance page](https://www.cfcmtg.com/refinance)) walks through break-even math. If you want cash for projects, compare a [HELOC vs. a cash-out refinance](/posts/heloc-vs-cash-out-refinance-2026/).
 
 ### 6. Get preapproved if you plan to buy
 
-A **preapproval** is a lender's written estimate of how much you can borrow after reviewing your credit, income and assets. It helps you shop with confidence and move fast. With the higher [2027 conforming loan limits](/posts/2027-conforming-loan-limits/), some buyers can now use a conforming loan instead of a jumbo loan.
+A **[preapproval](https://www.cfcmtg.com/purchase)** is a lender's written estimate of how much you can borrow after reviewing your credit, income and assets. It helps you shop with confidence and move fast. With the higher [2027 conforming loan limits](/posts/2027-conforming-loan-limits/), some buyers can now use a conforming loan instead of a jumbo loan.
 
 ### 7. Learn what moves rates
 

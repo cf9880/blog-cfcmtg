@@ -40,7 +40,7 @@ A real estate agent's job is to get the client to the closing table. The loan si
 1. **A clear, written preapproval** the listing agent can trust.
 2. **Fast answers** when an offer is being written or a counteroffer comes in.
 3. **Honest updates** if a condition, appraisal, or title issue appears.
-4. **Knowledge of the right loan program**, including VA, FHA, USDA, jumbo, and investor loans when those fit the buyer.
+4. **Knowledge of the right loan program**, including [VA](https://www.cfcmtg.com/va), [FHA](https://www.cfcmtg.com/fha), USDA, jumbo, and investor loans when those fit the buyer.
 5. **Availability outside a 9-to-5 weekday window**, because many showings, negotiations, and inspection calls happen at night or on weekends.
 
 Those points are about process, not slogans. A missed call on a Saturday can cost a buyer a home. A vague preapproval can cause a seller to take another offer.

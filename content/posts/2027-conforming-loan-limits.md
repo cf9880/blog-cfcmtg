@@ -36,7 +36,7 @@ If you're shopping for a home this winter, or your loan amount sits near the lin
 
 ## What Is a Conforming Loan Limit?
 
-A **conforming loan** is a conventional mortgage that meets Fannie Mae and Freddie Mac guidelines, including a maximum loan size. That maximum is the **conforming loan limit**. A loan above the limit for your county is a **jumbo loan** (also called a non-conforming loan).
+A **conforming loan** is a [conventional mortgage](https://www.cfcmtg.com/conventional) that meets Fannie Mae and Freddie Mac guidelines, including a maximum loan size. That maximum is the **conforming loan limit**. A loan above the limit for your county is a **[jumbo loan](https://www.cfcmtg.com/programs#jumbo)** (also called a non-conforming loan).
 
 The limit depends on the number of units and the county. For 2026, FHFA set:
 
@@ -76,7 +76,7 @@ High-cost county limits are based on local median home values and capped at 150%
 
 ### FHA borrowers
 
-HUD sets FHA's floor at 65% of the conforming limit and its ceiling at 150%. For 2026, that put the FHA one-unit floor at $541,287 ([HUD Mortgagee Letter 2025-23](https://www.hud.gov/sites/default/files/hudclips/documents/2025-23hsgml.pdf)). New FHA limits typically follow FHFA's announcement.
+HUD sets [FHA](https://www.cfcmtg.com/fha)'s floor at 65% of the conforming limit and its ceiling at 150%. For 2026, that put the FHA one-unit floor at $541,287 ([HUD Mortgagee Letter 2025-23](https://www.hud.gov/sites/default/files/hudclips/documents/2025-23hsgml.pdf)). New FHA limits typically follow FHFA's announcement.
 
 ## What Are Mortgage Rates Doing Right Now?
 

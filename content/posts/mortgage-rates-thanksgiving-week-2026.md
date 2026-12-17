@@ -24,7 +24,7 @@ faq:
 
 **Mortgage rates are a little higher heading into Thanksgiving week 2026. Freddie Mac's 30-year fixed average rose on November 19 from the week before, and Mortgage News Daily's daily index held about steady on November 23. Sales are slow, which gives prepared buyers more room to negotiate.**
 
-Thanksgiving is a week for family, food, and football, but plenty of people are also watching mortgage rates. If you're buying a home this winter or thinking about tapping your equity, here's a plain-English look at where mortgage rates stand this Thanksgiving week, what pushed them up, and the dates that could move them before the end of the year.
+Thanksgiving is a week for family, food, and football, but plenty of people are also watching mortgage rates. If you're [buying a home](https://www.cfcmtg.com/purchase) this winter or thinking about tapping your equity, here's a plain-English look at where mortgage rates stand this Thanksgiving week, what pushed them up, and the dates that could move them before the end of the year.
 
 ## Key Takeaways
 
@@ -82,7 +82,7 @@ That mix can create room to ask sellers for help with closing costs or a rate bu
 
 ## What If You Already Own a Home?
 
-With 30-year rates near recent highs, most owners with older, lower rates won't benefit from a standard refinance. If you want cash for projects, debt payoff, or college costs, a **HELOC** (home equity line of credit) lets you borrow against your equity without replacing your first mortgage. Coastal Funding offers HELOCs. Compare your options in our [HELOC vs. cash-out refinance guide](/posts/heloc-vs-cash-out-refinance-2026/).
+With 30-year rates near recent highs, most owners with older, lower rates won't benefit from a standard refinance. If you want cash for projects, debt payoff, or college costs, a **[HELOC](https://www.cfcmtg.com/heloc)** (home equity line of credit) lets you borrow against your equity without replacing your first mortgage. Coastal Funding offers HELOCs. Compare your options in our [HELOC vs. cash-out refinance guide](/posts/heloc-vs-cash-out-refinance-2026/).
 
 ## Frequently Asked Questions
 

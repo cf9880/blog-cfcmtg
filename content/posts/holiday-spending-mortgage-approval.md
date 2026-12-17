@@ -22,7 +22,7 @@ faq:
     a: "Usually, yes, if the gift comes from an eligible donor and is documented with a signed gift letter and proof of the transfer."
 ---
 
-**Yes, holiday spending can affect your mortgage approval. New credit cards, store financing, and higher card balances can lower your credit score and raise your debt-to-income (DTI) ratio, and lenders often re-check credit before closing. If you're buying or refinancing this winter, keep new debt off your credit report until after you close.**
+**Yes, holiday spending can affect your mortgage approval. New credit cards, store financing, and higher card balances can lower your credit score and raise your debt-to-income (DTI) ratio, and lenders often re-check credit before closing. If you're [buying](https://www.cfcmtg.com/purchase) or [refinancing](https://www.cfcmtg.com/refinance) this winter, keep new debt off your credit report until after you close.**
 
 The holiday season is here, and so are the sales. The National Retail Federation (NRF) forecast on October 15, 2026, that U.S. holiday retail sales in November and December will grow 4.2% from last year to about $1.013 trillion. If you're shopping for a home at the same time, a few smart choices can keep your loan on track.
 

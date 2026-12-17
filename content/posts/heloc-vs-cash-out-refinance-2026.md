@@ -36,9 +36,9 @@ With 30-year rates near recent highs and many homeowners holding loans from earl
 
 ## What Is the Difference Between a HELOC and a Cash-Out Refinance?
 
-A **cash-out refinance** pays off your current mortgage with a new, larger one. You receive the difference in cash at closing, and your entire balance moves to the new rate and term.
+A **[cash-out refinance](https://www.cfcmtg.com/refinance)** pays off your current mortgage with a new, larger one. You receive the difference in cash at closing, and your entire balance moves to the new rate and term.
 
-A **home equity line of credit (HELOC)** is a separate, second loan secured by your home. It works like a credit line: you draw what you need during a draw period, often 10 years, then repay over a set repayment period. The [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-line-of-credit-heloc-en-1001/) explains that most HELOCs carry variable rates, so payments can rise or fall.
+A **[home equity line of credit (HELOC)](https://www.cfcmtg.com/heloc)** is a separate, second loan secured by your home. It works like a credit line: you draw what you need during a draw period, often 10 years, then repay over a set repayment period. The [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-line-of-credit-heloc-en-1001/) explains that most HELOCs carry variable rates, so payments can rise or fall.
 
 ## What Are HELOC and Cash-Out Refinance Rates Right Now?
 

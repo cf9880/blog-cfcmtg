@@ -83,9 +83,9 @@ Freddie Mac's weekly average for a 30-year fixed loan fell on November 12, 2026,
 
 ## What Should I Do This Week?
 
-1. **Get preapproved** so your offer is ready. Call Coastal Funding at (833) 457-6500, 9 a.m. to 9 p.m., seven days a week.
+1. **[Get preapproved](https://www.cfcmtg.com/purchase)** so your offer is ready. Call Coastal Funding at (833) 457-6500, 9 a.m. to 9 p.m., seven days a week.
 2. **Talk with your agent about a late-December closing date**, not a date squeezed in before Thanksgiving.
-3. **Gather documents now:** pay stubs, tax returns, bank statements, and gift letters if someone is helping with the down payment.
+3. **Gather documents now** (our [mortgage document checklist](https://www.cfcmtg.com/checklist) has the full list): pay stubs, tax returns, bank statements, and gift letters if someone is helping with the down payment.
 4. **Keep your credit quiet** until after closing.
 5. **If you already have a contract,** ask your loan officer whether the current date still works after the holiday calendar is taken into account.
 

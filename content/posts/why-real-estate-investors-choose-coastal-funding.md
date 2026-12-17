@@ -36,7 +36,7 @@ If you are adding a rental, refinancing a property you already own, or planning 
 
 ## What Is a DSCR Loan?
 
-A **DSCR loan** is an investment-property mortgage. Instead of underwriting you mainly on W-2s or tax returns, the lender asks whether the property's rent is likely to cover the payment.
+A **[DSCR loan](https://www.cfcmtg.com/dscr)** is an investment-property mortgage. Instead of underwriting you mainly on W-2s or tax returns, the lender asks whether the property's rent is likely to cover the payment.
 
 **DSCR = monthly rent ÷ monthly PITIA**
 
@@ -73,7 +73,7 @@ Lenders still check credit, assets, and the property. A DSCR loan is not a no-re
 
 ## Can Investors Use a HELOC or Refinance Instead?
 
-Sometimes. If you have equity in a primary home or another rental, a cash-out refinance or a HELOC can fund a down payment on the next property. Coastal Funding does offer HELOCs. Whether that path is better than a standalone DSCR purchase depends on rates, prepayment terms, and how much equity you want to leave in the first property.
+Sometimes. If you have equity in a primary home or another rental, a cash-out refinance or a [HELOC](https://www.cfcmtg.com/heloc) can fund a down payment on the next property. Coastal Funding does offer HELOCs. Whether that path is better than a standalone DSCR purchase depends on rates, prepayment terms, and how much equity you want to leave in the first property.
 
 If you already have a rental, a DSCR cash-out refinance is another way some investors pull equity for repairs or the next purchase. Compare the new payment and any prepayment penalty before you decide.
 

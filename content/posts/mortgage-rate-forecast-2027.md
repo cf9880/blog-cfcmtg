@@ -95,9 +95,9 @@ It depends on your goals. Here's a simple way to think about it:
 
 ## What Can You Do Before Year-End?
 
-1. **Get preapproved before the holidays wrap up.** Lenders and appraisers get busy right before New Year's.
+1. **[Get preapproved](https://www.cfcmtg.com/purchase) before the holidays wrap up.** Lenders and appraisers get busy right before New Year's.
 2. **Watch the December 8-9 Federal Reserve meeting.** The Fed doesn't set mortgage rates, but its outlook can move bond yields.
-3. **Compare loan types.** FHA, VA, conventional, and jumbo loans price differently. A mortgage broker can compare several lenders at once.
+3. **Compare loan types.** [FHA](https://www.cfcmtg.com/fha), [VA](https://www.cfcmtg.com/va), conventional, and jumbo loans price differently. A mortgage broker can compare several lenders at once.
 4. **Avoid new debt.** A holiday car loan or big card balance can change your debt-to-income ratio.
 
 ## Frequently Asked Questions

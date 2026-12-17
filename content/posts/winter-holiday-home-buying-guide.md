@@ -119,9 +119,9 @@ Then book your inspection quickly. Inspectors' calendars fill up around the holi
 Coastal Funding Corporation is a mortgage broker, so we compare options from multiple wholesale lenders. Primary-home loans are offered in Florida, South Carolina, and Tennessee:
 
 - **Conventional loans:** As little as 3% down for qualified buyers
-- **FHA loans:** 3.5% minimum down with flexible credit guidelines
+- **[FHA loans](https://www.cfcmtg.com/fha):** 3.5% minimum down with flexible credit guidelines
 - **VA loans:** For eligible veterans and service members (see our [VA home loan guide](/posts/va-home-loan-guide-veterans-day/))
-- **USDA loans:** Zero-down options in eligible rural and suburban areas
+- **[USDA loans](https://www.cfcmtg.com/usda):** Zero-down options in eligible rural and suburban areas
 - **Jumbo loans:** For higher-priced homes above conforming limits
 - **DSCR loans:** For investors buying rental property, available nationwide
 
@@ -155,7 +155,7 @@ Possibly. If you itemize, mortgage interest, property taxes and certain points p
 
 ## Ready to Buy This Winter?
 
-Get preapproved before the holiday rush. Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)** or visit **[www.cfcmtg.com](https://www.cfcmtg.com/)** to talk with a licensed loan officer.
+[Get preapproved](https://www.cfcmtg.com/purchase) before the holiday rush. Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)** or visit **[www.cfcmtg.com](https://www.cfcmtg.com/)** to talk with a licensed loan officer.
 
 ## About Coastal Funding Corporation
 

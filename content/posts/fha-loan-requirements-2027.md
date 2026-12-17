@@ -23,7 +23,7 @@ faq:
 
 **What are the FHA loan requirements for 2027? Under HUD's rules, a credit score of 580 or higher can qualify for the minimum 3.5% down payment, while scores from 500 to 579 need 10% down. You also need steady, documented income, a manageable debt-to-income ratio, a home you'll live in, and a loan amount within your county's 2027 FHA limit.**
 
-FHA loans are insured by the Federal Housing Administration, part of the U.S. Department of Housing and Urban Development (HUD). Because the government insures the lender against loss, FHA guidelines are often more flexible than conventional loans on credit history and down payment. That makes FHA one of the most popular paths for first-time buyers and for anyone rebuilding credit.
+[FHA loans](https://www.cfcmtg.com/fha) are insured by the Federal Housing Administration, part of the U.S. Department of Housing and Urban Development (HUD). Because the government insures the lender against loss, FHA guidelines are often more flexible than conventional loans on credit history and down payment. That makes FHA one of the most popular paths for first-time buyers and for anyone rebuilding credit.
 
 If you're planning a move in 2027, here are the FHA loan requirements that matter most, in plain English.
 
@@ -76,7 +76,7 @@ Most counties sit at the floor, while higher-cost metro areas fall somewhere in 
 
 ### Steady income and employment
 
-Lenders typically review your last two years of work history and income. W-2 employees usually provide recent pay stubs, W-2s and possibly tax returns. Self-employed borrowers generally provide two years of personal and business tax returns. Gaps in employment aren't automatic deal-breakers, but expect to explain them.
+Lenders typically review your last two years of work history and income. W-2 employees usually provide recent pay stubs, W-2s and possibly tax returns. [Self-employed borrowers](https://www.cfcmtg.com/non-qm) generally provide two years of personal and business tax returns. Gaps in employment aren't automatic deal-breakers, but expect to explain them.
 
 ### Primary residence and property standards
 
@@ -105,7 +105,7 @@ Neither is automatically better. The right choice depends on your credit, saving
 
 1. **Check your credit reports** for errors at AnnualCreditReport.com.
 2. **Keep balances low** and avoid new credit before closing. See our tips on [holiday spending and mortgage approval](/posts/holiday-spending-mortgage-approval/).
-3. **Gather documents:** pay stubs, W-2s, two years of tax returns if needed, two months of bank statements, and ID.
+3. **Gather documents** (see our [mortgage document checklist](https://www.cfcmtg.com/checklist)): pay stubs, W-2s, two years of tax returns if needed, two months of bank statements, and ID.
 4. **Get pre-approved** so you know your price range before you shop.
 
 ## Frequently Asked Questions

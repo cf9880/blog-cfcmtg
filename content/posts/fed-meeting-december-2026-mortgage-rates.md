@@ -26,7 +26,7 @@ faq:
 
 **The December 2026 Fed meeting is set for December 8-9, and markets widely expect a quarter-point hike in the federal funds range. Mortgage rates don't follow the Fed directly, so the bigger risk for buyers is the Fed's message about 2027. Freddie Mac's 30-year average dipped slightly the week of November 25 but stayed near recent highs.**
 
-If you plan to buy a home or refinance in the next few months, the Federal Reserve's last meeting of 2026 is worth watching. Here's what's on the calendar, what experts expect, and how to plan your mortgage around it without guessing.
+If you plan to [buy a home](https://www.cfcmtg.com/purchase) or [refinance](https://www.cfcmtg.com/refinance) in the next few months, the Federal Reserve's last meeting of 2026 is worth watching. Here's what's on the calendar, what experts expect, and how to plan your mortgage around it without guessing.
 
 ## Key Takeaways
 

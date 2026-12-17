@@ -38,7 +38,7 @@ faq:
 
 Most home loans look at your **debt-to-income ratio (DTI)**. That means your pay stubs, W-2s, or tax returns. A DSCR loan flips that around. It asks one main question: **Does this property pay for itself?**
 
-Because of that, DSCR loans are usually **non-QM** loans. That stands for "non-qualified mortgage." It simply means the loan follows its own guidelines instead of the standard rules used for most owner-occupied mortgages.
+Because of that, DSCR loans are usually **[non-QM](https://www.cfcmtg.com/non-qm)** loans. That stands for "non-qualified mortgage." It simply means the loan follows its own guidelines instead of the standard rules used for most owner-occupied mortgages.
 
 ## How Do You Calculate a DSCR?
 
@@ -90,7 +90,7 @@ These are general ranges, not a quote. A loan officer can show you what fits you
 | Borrow in an LLC | Often allowed | Generally not |
 | Rate | Often higher | Often lower |
 
-If you have strong W-2 income and only one or two rentals, a conventional loan may cost less. If your taxes don't tell the full story, DSCR may be the easier path. A broker can price both. Learn more in [Mortgage Broker vs. Bank](../mortgage-broker-vs-bank/).
+If you have strong W-2 income and only one or two rentals, a [conventional loan](https://www.cfcmtg.com/conventional) may cost less. If your taxes don't tell the full story, DSCR may be the easier path. A broker can price both. Learn more in [Mortgage Broker vs. Bank](../mortgage-broker-vs-bank/).
 
 ## What's Happening in the Market for Investors?
 
@@ -133,7 +133,7 @@ Coastal Funding Corporation offers DSCR investment-property loans nationwide.
 
 ## Run the Numbers on Your Next Rental
 
-Have a rental property in mind, anywhere in the U.S.? Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)** or visit **[www.cfcmtg.com](https://www.cfcmtg.com/)** to talk with a licensed loan officer.
+Have a rental property in mind, anywhere in the U.S.? Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)** or visit our [DSCR and investment property loan page](https://www.cfcmtg.com/dscr) to talk with a licensed loan officer.
 
 ## About Coastal Funding Corporation
 

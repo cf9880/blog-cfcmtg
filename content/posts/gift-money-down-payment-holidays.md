@@ -22,7 +22,7 @@ faq:
     a: "Not on a Fannie Mae conventional investment-property loan; Fannie Mae's guide says gifts are not allowed on investment properties. Gift funds are mainly for primary residences and, with limits, second homes."
 ---
 
-**Yes, you can use gift money for a down payment on most primary-residence mortgages, including conventional and FHA loans. The gift has to come from an acceptable donor, it cannot be a loan in disguise, and it must be documented with a signed gift letter and proof of the transfer. Plan the paperwork before the money moves, not after.**
+**Yes, you can use gift money for a down payment on most primary-residence mortgages, including [conventional](https://www.cfcmtg.com/conventional) and [FHA loans](https://www.cfcmtg.com/fha). The gift has to come from an acceptable donor, it cannot be a loan in disguise, and it must be documented with a signed gift letter and proof of the transfer. Plan the paperwork before the money moves, not after.**
 
 The holidays are when a lot of families talk about money, and for some home buyers that conversation includes help with a down payment. A gift can be a big boost. It can also slow down a loan if it shows up as an unexplained deposit. This guide walks through the rules so a generous gift does not turn into an underwriting headache.
 
@@ -57,7 +57,7 @@ The donor **cannot** be the builder, developer, real estate agent or any other i
 
 FHA rules in HUD Handbook 4000.1, as summarized by [FHA.com](https://www.fha.com/fha_article?id=785), allow gifts from a family member, your employer or labor union, a close friend with a clearly defined and documented interest in you, a charitable organization, or a government agency or public entity with a homeownership assistance program. FHA defines gifts as contributions of cash or equity with no expectation of repayment.
 
-VA, USDA and jumbo loans have their own gift rules. We will check the specific program before you accept the money.
+[VA](https://www.cfcmtg.com/va), USDA and jumbo loans have their own gift rules. We will check the specific program before you accept the money.
 
 ## What Goes in a Gift Letter?
 

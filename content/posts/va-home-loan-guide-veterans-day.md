@@ -24,7 +24,7 @@ faq:
     a: "Often. On October 20, 2026, Mortgage News Daily's index showed the 30-year VA average running below the top-tier 30-year conventional average. Your rate depends on your own profile."
 ---
 
-**A VA home loan is a mortgage backed by the U.S. Department of Veterans Affairs for eligible veterans, service members, and some surviving spouses. Most borrowers can buy with no down payment and no monthly mortgage insurance. In exchange, most pay a one-time VA funding fee. This Veterans Day, here's how the benefit works and what it costs.**
+**A [VA home loan](https://www.cfcmtg.com/va) is a mortgage backed by the U.S. Department of Veterans Affairs for eligible veterans, service members, and some surviving spouses. Most borrowers can buy with no down payment and no monthly mortgage insurance. In exchange, most pay a one-time VA funding fee. This Veterans Day, here's how the benefit works and what it costs.**
 
 ## Key Takeaways
 
@@ -103,7 +103,7 @@ If you already have a VA loan, an **Interest Rate Reduction Refinance Loan (IRRR
 3. **Get preapproved** so you know your budget.
 4. **Compare offers.** A broker can shop several lenders at once. See our guide, [Mortgage Broker vs. Bank](../mortgage-broker-vs-bank/).
 
-Coastal Funding Corporation also offers conventional, FHA, USDA, and jumbo loans, so we can compare a VA loan side by side with other options.
+Coastal Funding Corporation also offers [conventional](https://www.cfcmtg.com/conventional), [FHA](https://www.cfcmtg.com/fha), USDA, and jumbo loans, so we can compare a VA loan side by side with other options.
 
 ## Frequently Asked Questions
 

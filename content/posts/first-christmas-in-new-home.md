@@ -78,7 +78,7 @@ Store these in one folder (paper or digital):
 
 ## Is It Too Late to Buy Before the Holidays?
 
-It depends on your timeline and the property. Some buyers still close in December. If you're still house hunting, read [whether there's still time to close before year-end](/posts/still-time-to-close-before-year-end-2026/). If you'd rather spend the holidays planning, a preapproval in December puts you ahead of the spring market.
+It depends on your timeline and the property. Some buyers still close in December. If you're still house hunting, read [whether there's still time to close before year-end](/posts/still-time-to-close-before-year-end-2026/). If you'd rather spend the holidays planning, a [preapproval](https://www.cfcmtg.com/purchase) in December puts you ahead of the spring market.
 
 ## Frequently Asked Questions
 

@@ -83,8 +83,8 @@ Even then, it's smart to get at least one more quote to compare.
 
 A broker often shines when you:
 
-- Want to **compare** conventional, FHA, VA, USDA, and jumbo options in one place
-- Are **self-employed** or have a less typical income
+- Want to **compare** conventional, FHA, VA, USDA, and jumbo options in one place (see our [loan programs](https://www.cfcmtg.com/programs))
+- Are **[self-employed](https://www.cfcmtg.com/non-qm)** or have a less typical income
 - Are an **investor** looking at a [DSCR loan](../dscr-loan-guide/)
 - Are a veteran weighing a [VA home loan](../va-home-loan-guide-veterans-day/) against other programs
 - Want a guide who can explain the trade-offs in plain English

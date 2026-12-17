@@ -90,7 +90,7 @@ Here's what we aim to deliver on every loan:
 
 ## What loan options are available?
 
-Coastal Funding offers primary-home loans in **Florida, South Carolina, and Tennessee**, and DSCR investment loans nationwide:
+Coastal Funding offers primary-home loans in **[Florida](https://www.cfcmtg.com/pensacola), [South Carolina](https://www.cfcmtg.com/charleston), and [Tennessee](https://www.cfcmtg.com/hendersonville)**, and DSCR investment loans nationwide:
 
 - **Conventional loans:** as little as 3% down for qualified first-time buyers. The 2026 baseline conforming limit is **$832,750** for a one-unit home ([FHFA](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2026)).
 - **FHA loans:** 3.5% down with flexible credit guidelines.

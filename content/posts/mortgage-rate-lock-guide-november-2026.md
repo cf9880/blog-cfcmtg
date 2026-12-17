@@ -70,7 +70,7 @@ What does a small move cost? Even a modest rate increase raises your monthly pri
 
 Choose a lock that covers your contract closing date with some room to spare:
 
-- **30 days:** Common for a refinance or a quick purchase with a clean file.
+- **30 days:** Common for a [refinance](https://www.cfcmtg.com/refinance) or a quick [purchase](https://www.cfcmtg.com/purchase) with a clean file.
 - **45 days:** A safer choice for many purchases, especially around holidays.
 - **60 days or more:** Useful for new construction or complex files, usually at a higher cost.
 

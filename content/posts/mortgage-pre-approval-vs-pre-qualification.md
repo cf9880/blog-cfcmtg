@@ -49,7 +49,7 @@ The weakness is simple. If nothing was verified, the number is only as good as t
 
 ## What Is a Mortgage Pre-Approval?
 
-A **pre-approval** is a deeper review. A lender typically pulls your credit, reviews documents such as pay stubs, W-2s or tax returns and bank statements, and runs your file through underwriting guidelines. The result is a letter that says the lender is generally willing to lend to you up to a certain amount, based on stated assumptions.
+A **[pre-approval](https://www.cfcmtg.com/purchase)** is a deeper review. A lender typically pulls your credit, reviews documents such as pay stubs, W-2s or tax returns and bank statements (our [mortgage document checklist](https://www.cfcmtg.com/checklist) lists what to gather), and runs your file through underwriting guidelines. The result is a letter that says the lender is generally willing to lend to you up to a certain amount, based on stated assumptions.
 
 Under the federal Home Mortgage Disclosure Act rules (Regulation C), a true "preapproval program" involves a comprehensive review of creditworthiness, including verification of income and resources, with a written commitment that's subject only to limited conditions, such as finding a suitable property. Not every letter called a pre-approval meets that standard, which is why the questions below matter.
 

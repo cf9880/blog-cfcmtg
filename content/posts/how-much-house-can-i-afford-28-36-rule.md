@@ -21,7 +21,7 @@ faq:
     a: "Get pre-approved. A loan originator reviews your credit, income, debts and assets and shows you a realistic price range for each loan option. A pre-approval is not a commitment to lend."
 ---
 
-**How much house can you afford? A common starting point is the 28/36 rule: keep total housing costs near 28% of your gross monthly income and all monthly debts near 36%. Lenders look at your full debt-to-income ratio, credit, savings and loan type, so a pre-approval gives you the real number for your situation.**
+**How much house can you afford? A common starting point is the 28/36 rule: keep total housing costs near 28% of your gross monthly income and all monthly debts near 36%. Lenders look at your full debt-to-income ratio, credit, savings and loan type, so a [pre-approval](https://www.cfcmtg.com/purchase) gives you the real number for your situation.**
 
 "How much house can I afford?" is the first question most buyers ask, and it's a smart one to answer before you fall in love with a listing. The answer isn't just a price. It's a monthly budget that fits your income, your other debts and the life you want to keep living after closing day. This guide explains the 28/36 rule, how lenders really measure affordability, and the costs people forget.
 
@@ -76,7 +76,7 @@ If family is helping with the down payment, read our guide to [using gift money 
 
 For national context, the National Association of REALTORS® reported a median existing-home price of $416,700 in October 2026, up 0.4% from a year earlier, with inventory at a 5.1-month supply ([NAR, November 12, 2026](https://www.nar.realtor/newsroom/existing-home-sales-decreased-5-5-percent-october-nar-report)). Local prices can be far above or below that, which is why your budget, not the national median, should set your search range.
 
-Loan size matters too. For 2027, FHFA raised the baseline conforming loan limit for one-unit homes to $855,400 in most of the country ([FHFA, November 24, 2026](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027)). Loans above your county's limit are jumbo loans with their own guidelines. See our breakdown of [2027 conforming loan limits](/posts/2027-conforming-loan-limits/) and [FHA loan limits for 2027](/posts/fha-loan-limits-2027/).
+Loan size matters too. For 2027, FHFA raised the baseline conforming loan limit for one-unit homes to $855,400 in most of the country ([FHFA, November 24, 2026](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027)). Loans above your county's limit are [jumbo loans](https://www.cfcmtg.com/programs#jumbo) with their own guidelines. See our breakdown of [2027 conforming loan limits](/posts/2027-conforming-loan-limits/) and [FHA loan limits for 2027](/posts/fha-loan-limits-2027/).
 
 ## How Can I Afford More House Without Overstretching?
 
