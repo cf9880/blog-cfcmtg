@@ -1,7 +1,7 @@
 ---
 title: "Best Mortgage Company? How Home Buyers and Owners Choose"
 date: 2026-10-22T15:30:00-05:00
-lastmod: 2026-12-06T13:00:00-06:00
+lastmod: 2026-12-17T11:30:00-06:00
 description: "Looking for the best mortgage company for buying or refinancing? Use this checklist, questions to ask, and loan options from Coastal Funding (NMLS 103035)."
 tags: ["best mortgage company", "best mortgage lender", "mortgage broker near me", "how to choose a mortgage lender", "refinance lender", "questions to ask a mortgage lender", "mortgage company near me"]
 author: "Coastal Funding Corporation"
@@ -111,7 +111,7 @@ Rates are higher than a year ago: Freddie Mac's 30-year average in late October 
 
 **Break-even point (definition):** your total closing costs divided by your monthly savings. It's how many months it takes for the refinance to pay for itself. If you plan to move before then, a refinance may not be worth it.
 
-Not sure? Ask us for a free rate check. We'll compare a refinance, a HELOC (home equity line of credit), or simply keeping your current loan. Curious why rates move? See [What Moves Mortgage Rates?](/posts/what-moves-mortgage-rates/).
+Not sure? Ask us for a custom loan scenario review. We'll compare a refinance, a HELOC (home equity line of credit), or simply keeping your current loan. Curious why rates move? See [What Moves Mortgage Rates?](/posts/what-moves-mortgage-rates/).
 
 ## Ready to compare? Call or apply today
 

@@ -1,7 +1,7 @@
 ---
 title: "Should I Refinance Before Year-End 2026? Who It Helps"
 date: 2026-11-10T06:45:00-06:00
-lastmod: 2026-12-06T13:00:00-06:00
+lastmod: 2026-12-17T11:30:00-06:00
 description: "Should you refinance before year-end 2026? Rates have eased for three weeks. See who benefits, break-even math and options like dropping FHA MIP."
 tags: ["refinance", "mortgage rates", "year-end", "fha mip", "homeowners"]
 keywords: ["should I refinance before year-end", "refinance november 2026", "mortgage refinance break-even", "remove fha mortgage insurance refinance", "mortgage rates this week"]
@@ -70,7 +70,7 @@ Divorce, removing a co-borrower, or switching from a 30-year to a 15-year loan a
 
 ### 6. VA and FHA streamline options
 
-If you already have a VA or FHA loan at a higher rate, a VA Interest Rate Reduction Refinance Loan (IRRRL) or FHA Streamline may offer a lighter-documentation path. The VA lists a 0.5% funding fee for an IRRRL.
+If you already have a VA or FHA loan at a higher rate, a VA Interest Rate Reduction Refinance Loan (IRRRL) or FHA Streamline may offer a lighter-documentation path. The VA charges a smaller funding fee on an IRRRL than on a purchase.
 
 ## How Do You Figure Your Break-Even Point?
 

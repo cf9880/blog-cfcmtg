@@ -1,7 +1,7 @@
 ---
 title: "VA Home Loan Guide for Veterans Day: Benefits and Costs"
 date: 2026-10-21T06:00:00-05:00
-lastmod: 2026-12-06T13:00:00-06:00
+lastmod: 2026-12-17T11:30:00-06:00
 description: "VA home loan guide for Veterans Day 2026: who qualifies, zero down, no monthly mortgage insurance, the VA funding fee, and current VA rate trends."
 tags: ["va loans", "veterans", "first-time homebuyers", "mortgage rates", "veterans day"]
 keywords: ["VA home loan", "VA loan requirements", "VA funding fee", "VA loan rates"]
@@ -17,7 +17,7 @@ faq:
   - q: "Do VA loans have mortgage insurance?"
     a: "No. VA loans don't charge monthly mortgage insurance. Most borrowers pay a one-time VA funding fee instead, which can be financed into the loan."
   - q: "How much is the VA funding fee?"
-    a: "For a first-time purchase with less than 5% down, it's 2.15% of the loan amount. It's 3.3% after first use with less than 5% down, and lower with 5% or 10% down, per VA.gov."
+    a: "It depends on your down payment and whether you have used a VA loan before. A larger down payment generally means a lower fee, and repeat use can mean a higher fee. Veterans with a service-connected disability are usually exempt. See VA.gov for the current fee chart."
   - q: "Who doesn't have to pay the VA funding fee?"
     a: "Veterans receiving or eligible for VA disability compensation, eligible surviving spouses receiving DIC, and certain others such as qualifying Purple Heart recipients on active duty are exempt."
   - q: "Are VA loan rates lower than conventional rates?"
@@ -30,7 +30,7 @@ faq:
 
 - **No down payment** is often required for borrowers with full entitlement.
 - **No monthly mortgage insurance**, ever. Most borrowers pay a one-time funding fee instead.
-- **Funding fee:** 2.15% of the loan for a first-time purchase with less than 5% down ([VA.gov](https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/)).
+- **Funding fee:** a one-time fee that varies with your down payment and whether you have used a VA loan before ([VA.gov](https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/)).
 - **Rates:** Mortgage News Daily's 30-year VA index ran below the conventional 30-year on October 20, 2026.
 - Veterans with a service-connected disability rating are usually **exempt** from the funding fee.
 
@@ -65,15 +65,9 @@ You'll still need to meet the lender's credit and income standards. The home mus
 
 ### The VA Funding Fee
 
-According to [VA.gov](https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/) (rate charts effective April 7, 2023), purchase funding fees are:
+The VA funding fee is a one-time fee. According to [VA.gov](https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/), the amount depends on your down payment and whether you have used a VA loan before. In general, a larger down payment means a lower fee, and using the benefit again can mean a higher fee when you put little or nothing down. See VA.gov for the current fee chart.
 
-| Down payment | First use | After first use |
-|---|---|---|
-| Less than 5% | 2.15% | 3.3% |
-| 5% or more | 1.5% | 1.5% |
-| 10% or more | 1.25% | 1.25% |
-
-**Example:** On a first-time VA purchase with no money down, the funding fee would be 2.15% of the loan amount. You can pay it at closing or add it to the loan.
+You can pay the funding fee at closing or add it to the loan.
 
 ### Who Is Exempt?
 
@@ -94,7 +88,7 @@ VA rates often run a bit below conventional rates. Your own rate will depend on 
 
 ## What About Refinancing With a VA Loan?
 
-If you already have a VA loan, an **Interest Rate Reduction Refinance Loan (IRRRL)** may help lower your rate or switch from an adjustable to a fixed rate. The VA funding fee on an IRRRL is 0.5%. Whether it makes sense depends on today's rates compared with yours.
+If you already have a VA loan, an **Interest Rate Reduction Refinance Loan (IRRRL)** may help lower your rate or switch from an adjustable to a fixed rate. The VA charges a smaller funding fee on an IRRRL than on a purchase. Whether it makes sense depends on today's rates compared with yours.
 
 ## How Do I Get Started With a VA Loan?
 
@@ -121,7 +115,7 @@ No. VA loans don't charge monthly mortgage insurance. Most borrowers pay a one-t
 
 ### How much is the VA funding fee?
 
-For a first-time purchase with less than 5% down, it's 2.15% of the loan amount. It's 3.3% after first use with less than 5% down, and lower with 5% or 10% down, per [VA.gov](https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/).
+It depends on your down payment and whether you have used a VA loan before. A larger down payment generally means a lower fee, and repeat use can mean a higher fee. Veterans with a service-connected disability are usually exempt. See [VA.gov](https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/) for the current fee chart.
 
 ### Who doesn't have to pay the VA funding fee?
 

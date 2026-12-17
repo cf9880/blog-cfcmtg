@@ -1,10 +1,10 @@
 ---
 title: "Mortgage Broker vs. Bank: Which Is Better for Your Loan?"
 date: 2026-10-21T06:30:00-05:00
-lastmod: 2026-12-06T13:00:00-06:00
-description: "Mortgage broker vs. bank: how each works, how they're paid, and why comparing more rate quotes can save money, based on Freddie Mac research."
-tags: ["mortgage broker", "mortgage tips", "first-time homebuyers", "refinance", "rate shopping"]
-keywords: ["mortgage broker vs bank", "mortgage broker", "compare mortgage rates", "wholesale lender"]
+lastmod: 2026-12-17T11:30:00-06:00
+description: "Mortgage broker vs. bank: how each works, how they're paid, and why comparing loan options from several lenders can help, based on Freddie Mac research."
+tags: ["mortgage broker", "mortgage tips", "first-time homebuyers", "refinance", "loan options"]
+keywords: ["mortgage broker vs bank", "mortgage broker", "compare loan options", "wholesale lender"]
 author: "Coastal Funding Corporation"
 image: "/images/mortgage-broker-vs-bank.jpg"
 image_alt: "Several loan offer documents fanned out with a magnifying glass, comparing a mortgage broker vs bank"
@@ -13,22 +13,22 @@ faq:
   - q: "What is the difference between a mortgage broker and a bank?"
     a: "A bank lends its own money and offers only its own loan products. A mortgage broker compares loans from multiple wholesale lenders and helps you choose one."
   - q: "Is a mortgage broker more expensive than a bank?"
-    a: "Not necessarily. Brokers are paid by the lender or by the borrower, and that cost is disclosed on your Loan Estimate. Because brokers can access wholesale pricing from several lenders, the total cost is often competitive."
-  - q: "How much can comparing mortgage rates save?"
-    a: "Freddie Mac research found that during high-rate months in late 2022, borrowers with two rate quotes could have saved as much as $600 a year, and those with four or more could have saved over $1,200 a year."
+    a: "Not necessarily. Brokers are paid by the lender or by the borrower, and that cost is disclosed on your Loan Estimate. Because brokers can access wholesale pricing from several lenders, you get more options to review with transparent broker pricing."
+  - q: "Does getting quotes from more than one lender help?"
+    a: "Freddie Mac research found that borrowers who got quotes from more than one lender tended to get better loan terms, especially when rates were high. A broker can compare loan options from multiple wholesale lenders with one application."
   - q: "Will shopping for a mortgage hurt my credit?"
     a: "Usually only a little. Credit scoring models generally treat multiple mortgage inquiries within a short window, typically 14 to 45 days depending on the model, as a single inquiry."
   - q: "How do I check if a mortgage broker is licensed?"
     a: "Look up the company or loan officer on NMLS Consumer Access. Coastal Funding Corporation's NMLS number is 103035."
 ---
 
-**A mortgage broker compares loans from many wholesale lenders for you, while a bank can only offer its own loans. Banks may be convenient if you already bank there. Brokers give you more choices with one application. Freddie Mac research shows that comparing more rate quotes can save borrowers real money.**
+**A mortgage broker compares loans from many wholesale lenders for you, while a bank can only offer its own loans. Banks may be convenient if you already bank there. Brokers give you more choices with one application. Freddie Mac research shows that getting quotes from more than one lender can help borrowers get better loan terms.**
 
 ## Key Takeaways
 
 - **Banks** (retail lenders) offer only their own loan products and pricing.
 - **Mortgage brokers** shop multiple **wholesale lenders** on your behalf.
-- Freddie Mac found borrowers with **four or more quotes** could have saved **more than $1,200 a year** during high-rate months in late 2022.
+- Freddie Mac research found that borrowers who got **more than one quote** tended to get better loan terms, especially in high-rate markets.
 - Compare offers using the official **Loan Estimate**, which lenders must send within three business days of your application.
 - Always check a broker's license on **NMLS Consumer Access**.
 
@@ -50,13 +50,13 @@ A bank, credit union, or retail mortgage company lends its own money. Its loan o
 | Niche loans (like DSCR) | Often available | Depends on the bank |
 | Existing relationship perks | Not usually | Sometimes |
 
-## Does Comparing Mortgage Rates Really Save Money?
+## Does Getting Quotes From More Than One Lender Help?
 
 Yes, and the research backs it up.
 
-- In a [2023 study](https://www.freddiemac.com/research/insight/20230216-when-rates-are-higher-borrowers-who-shop-around-save), Freddie Mac found that from 2010 to 2021, borrowers who got quotes from two lenders lowered their rate by an average of 0.10 percentage point. In 2022, the average gain doubled to 0.20.
-- During the high-rate months of October and November 2022, **two quotes** could have saved as much as **$600 a year**, and **four or more** could have saved **more than $1,200 a year**.
-- An earlier [Freddie Mac analysis](https://www.freddiemac.com/fmac-resources/research/pdf/201804-Insight.pdf) found one extra quote saved about $1,500 over the life of a typical loan, and five quotes saved about $3,000.
+- In a [2023 study](https://www.freddiemac.com/research/insight/20230216-when-rates-are-higher-borrowers-who-shop-around-save), Freddie Mac found that from 2010 to 2021, borrowers who got quotes from two lenders tended to get a modestly better rate. In 2022, the average benefit was about twice as large.
+- During the high-rate months of October and November 2022, borrowers with **two quotes**, and especially **four or more**, tended to come out ahead compared with borrowers who got only one.
+- An earlier [Freddie Mac analysis](https://www.freddiemac.com/fmac-resources/research/pdf/201804-Insight.pdf) found that each additional quote was linked to meaningful savings over the life of a typical loan, with the biggest benefit for borrowers who got several quotes.
 
 Rates are high again today. Freddie Mac's 30-year average in mid-October 2026 was well above where it stood a year earlier ([Freddie Mac](https://www.freddiemac.com/pmms)). When rates are high, small differences between lenders matter more. A broker makes that comparison simpler.
 
@@ -108,11 +108,11 @@ A bank lends its own money and offers only its own loan products. A mortgage bro
 
 ### Is a mortgage broker more expensive than a bank?
 
-Not necessarily. Brokers are paid by the lender or by the borrower, and that cost is disclosed on your Loan Estimate. Because brokers can access wholesale pricing from several lenders, the total cost is often competitive.
+Not necessarily. Brokers are paid by the lender or by the borrower, and that cost is disclosed on your Loan Estimate. Because brokers can access wholesale pricing from several lenders, you get more options to review with transparent broker pricing.
 
-### How much can comparing mortgage rates save?
+### Does getting quotes from more than one lender help?
 
-Freddie Mac research found that during high-rate months in late 2022, borrowers with two rate quotes could have saved as much as $600 a year, and those with four or more could have saved over $1,200 a year.
+Freddie Mac research found that borrowers who got quotes from more than one lender tended to get better loan terms, especially when rates were high. A broker can compare loan options from multiple wholesale lenders with one application.
 
 ### Will shopping for a mortgage hurt my credit?
 
