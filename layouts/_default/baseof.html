@@ -4,7 +4,7 @@
 {{/* seo-2026-11-29 */}}{{ $full := printf "%s | %s" .Title site.Title }}{{ $title := cond .IsHome (printf "%s | %s" site.Title site.Params.tagline) (cond (gt (len $full) 65) .Title $full) }}
 {{ $desc := cond .IsHome site.Params.description (default site.Params.description (.Description | default .Summary | plainify)) }}
 {{ $n := len .RegularPages }}{{ if and (eq .Kind "term") (not .Description) }}{{ $desc = printf "%d %s article%s from %s. %s" $n .Title (cond (eq $n 1) "" "s") site.Title site.Params.description }}{{ else if and (eq .Kind "taxonomy") (not .Description) }}{{ $desc = printf "Browse every %s topic on %s. %s" (lower .Title) site.Title site.Params.description }}{{ else if and (eq .Kind "section") (not .Description) }}{{ $desc = printf "All articles from %s. %s" site.Title site.Params.description }}{{ end }}
-{{ $noindex := or (eq .Kind "taxonomy") (and (eq .Kind "term") (lt $n 2)) }}
+{{ $noindex := or (eq .Kind "taxonomy") (and (eq .Kind "term") (lt $n 3)) (and (eq .Kind "section") (eq .Section "posts")) }}{{/* seo-2026-12-17: /posts/ duplicates home; thin tags = fewer than 3 posts */}}
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $desc | truncate 160 }}">
 <link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="{{ "favicon-32x32.png" | relURL }}"><link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
@@ -51,6 +51,7 @@ pre{max-width:100%;overflow-x:auto}
 @media(max-width:350px){.ctas .cta{font-size:.78rem;padding:.45rem .35rem}}
 .sm{display:none}@media(max-width:640px){.lg{display:none}.sm{display:inline}}
 article .cta{white-space:normal;max-width:100%;text-align:center}
+.related{margin:2rem 0 1rem;padding-top:1rem;border-top:1px solid #eee}.related h2{font-size:1.25rem;margin:.2rem 0 .6rem}.related ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.8rem}.related li{display:flex;gap:.6rem;align-items:center;border:1px solid #eee;border-radius:6px;padding:.5rem}.related img{width:84px;height:56px;object-fit:cover;border-radius:4px;flex:0 0 84px}.related a{text-decoration:none;font-weight:600}
 .post>a:has(.thumb){flex:0 0 180px;display:block}.post .thumb{width:100%;display:block}
 @media(max-width:600px){.post>a:has(.thumb){flex:none;width:100%}}
 </style>{{ partial "theme-dark.html" . }}</head><body>

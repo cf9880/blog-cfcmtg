@@ -1,0 +1,23 @@
+{{/* Related posts: up to 4 posts sharing the most tags, filled with the newest posts if needed. */}}
+{{- if eq .Section "posts" }}
+{{- $cur := . }}
+{{- $mine := slice }}
+{{- range $k, $v := $cur.Params.tags }}{{ $mine = $mine | append (lower (printf "%v" $v)) }}{{ end }}
+{{- $scored := slice }}
+{{- range where site.RegularPages "Section" "posts" }}
+  {{- if ne .RelPermalink $cur.RelPermalink }}
+    {{- $shared := 0 }}
+    {{- range $k, $v := .Params.tags }}{{ if in $mine (lower (printf "%v" $v)) }}{{ $shared = add $shared 1 }}{{ end }}{{ end }}
+    {{- $scored = $scored | append (dict "page" . "shared" $shared "date" .Date) }}
+  {{- end }}
+{{- end }}
+{{- $rel := slice }}
+{{- range first 4 (where (sort $scored "shared" "desc") "shared" ">" 0) }}{{ $rel = $rel | append .page }}{{ end }}
+{{- range sort $scored "date" "desc" }}{{ if and (lt (len $rel) 4) (not (in $rel .page)) }}{{ $rel = $rel | append .page }}{{ end }}{{ end }}
+{{- with $rel }}
+<section class="related" aria-labelledby="related-heading"><h2 id="related-heading">Related Posts</h2><ul>
+{{- range . }}{{ $img := partial "imgurl.html" (dict "page" . "abs" false) }}{{ $rp := .RelPermalink }}<li>{{ with $img }}<a href="{{ $rp }}" tabindex="-1" aria-hidden="true"><img src="{{ $img }}" alt="" loading="lazy" decoding="async" width="84" height="56"></a>{{ end }}<a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+{{- end }}
+</ul></section>
+{{- end }}
+{{- end }}

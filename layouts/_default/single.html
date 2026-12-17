@@ -3,4 +3,5 @@
 {{ if and $src (not $dup) }}<img class="feat" src="{{ $src }}" alt="{{ default .Title .Params.image_alt }}" fetchpriority="high" decoding="async">{{ end }}
 {{ .Content }}
 {{ partial "faq.html" . }}
+{{ partial "related.html" . }}
 <p><a class="cta" href="{{ site.Params.mainsite }}">Ready to talk? Visit {{ site.Params.maindomain }}</a></p></article>{{ end }}
