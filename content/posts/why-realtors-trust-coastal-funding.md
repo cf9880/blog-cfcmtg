@@ -76,7 +76,7 @@ Once the buyer is under contract, speed still matters. [Zillow](https://www.zill
 
 Coastal Funding is available **9 a.m. to 9 p.m., seven days a week**. That schedule is meant for the way real estate actually works: evening showings, Sunday open houses, and last-minute questions before an offer deadline.
 
-Jay Spurlin, Mortgage Loan Originator, NMLS 183681, has been in the mortgage business since 2000. The company was founded in 2004 in Myrtle Beach, South Carolina, and is now headquartered at 534 S. Navy Blvd, Pensacola, Florida 32507. Primary-residence lending is offered in Florida, South Carolina, and Tennessee. DSCR loans are offered in 40+ states.
+Jay Spurlin, Mortgage Loan Originator, NMLS 183681, has 27 years of experience in the mortgage business. The company was founded in 2004 in Myrtle Beach, South Carolina, and is now headquartered at 534 S. Navy Blvd, Pensacola, Florida 32507. Primary-residence lending is offered in Florida, South Carolina, and Tennessee. DSCR loans are offered in 40+ states.
 
 ## What Loan Programs Can Agents Expect Their Buyers to Be Considered For?
 
