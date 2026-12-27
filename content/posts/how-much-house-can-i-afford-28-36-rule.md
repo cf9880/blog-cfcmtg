@@ -74,7 +74,7 @@ If family is helping with the down payment, read our guide to [using gift money 
 
 ## What Do Home Prices Look Like Right Now?
 
-For national context, the National Association of REALTORS® reported a median existing-home price of $416,700 in October 2026, up 0.4% from a year earlier, with inventory at a 5.1-month supply ([NAR, November 12, 2026](https://www.nar.realtor/newsroom/existing-home-sales-decreased-5-5-percent-october-nar-report)). Local prices can be far above or below that, which is why your budget, not the national median, should set your search range.
+For national context, the National Association of REALTORS® reported a median existing-home price of $416,700 in October 2026, up 0.4% from a year earlier, with inventory at a 5.1-month supply ([NAR, November 12, 2026](https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales)). Local prices can be far above or below that, which is why your budget, not the national median, should set your search range.
 
 Loan size matters too. For 2027, FHFA raised the baseline conforming loan limit for one-unit homes to $855,400 in most of the country ([FHFA, November 24, 2026](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027)). Loans above your county's limit are [jumbo loans](https://www.cfcmtg.com/programs#jumbo) with their own guidelines. See our breakdown of [2027 conforming loan limits](/posts/2027-conforming-loan-limits/) and [FHA loan limits for 2027](/posts/fha-loan-limits-2027/).
 
